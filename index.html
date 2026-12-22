@@ -40,6 +40,11 @@ nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;flex-wrap:nowra
 .tag{background:#ebf4ff;color:#2c5282;border-radius:4px;padding:2px 8px}
 .plat{color:#4a5568;font-weight:600}
 .sum{font-size:13px;color:#4a5568;margin-bottom:8px}
+.recbox{background:#f7fafc;border:1px dashed #cbd5e0;border-radius:8px;padding:10px 12px;margin:8px 0 10px}
+.rec-title{font-size:14px;color:#1a365d;font-weight:600;line-height:1.5;margin-bottom:6px}
+.rec-reason{font-size:12px;color:#5a6472;line-height:1.5}
+.rec-label{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:#dd6b20;border-radius:4px;padding:1px 7px;margin-right:7px;vertical-align:1px}
+.rec-reason .rec-label{background:#3182ce}
 .link{font-size:12px;color:#2b6cb0;text-decoration:none}.link:hover{text-decoration:underline}
 .topic-sec{margin-bottom:26px}
 .topic-sec h3{font-size:17px;color:#2c5282;padding:8px 0;border-bottom:2px solid #bee3f8;margin-bottom:12px}
@@ -52,48 +57,52 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <div class="stats"><div class="stat"><b>93</b><span>条资讯</span></div><div class="stat"><b>37</b><span>平台</span></div><div class="stat"><b>8</b><span>话题类型</span></div></div>
 </div></header>
 <nav><div class="wrap"><button class="nav-btn active" data-p="summary">📊 汇总 (93)</button>
-<button class="nav-btn" data-p="p60551">今日头条 (39)</button>
-<button class="nav-btn" data-p="p18291">西安新闻网 (4)</button>
-<button class="nav-btn" data-p="p81581">腾讯新闻 (4)</button>
-<button class="nav-btn" data-p="p33449">西安中考网 (4)</button>
-<button class="nav-btn" data-p="p21868">西安本地宝 (3)</button>
-<button class="nav-btn" data-p="p78017">房天下 (2)</button>
-<button class="nav-btn" data-p="p2209">光明网 (2)</button>
-<button class="nav-btn" data-p="p41857">中国经济网 (2)</button>
-<button class="nav-btn" data-p="p49086">陕西省医疗保障局 (2)</button>
-<button class="nav-btn" data-p="p9957">华商网 (2)</button>
-<button class="nav-btn" data-p="p74973">新城区人民政府 (2)</button>
-<button class="nav-btn" data-p="p48255">公共资源交易平台 (2)</button>
-<button class="nav-btn" data-p="p57649">幸福里 (1)</button>
-<button class="nav-btn" data-p="p3750">西安海关 (1)</button>
-<button class="nav-btn" data-p="p65330">三秦都市报 (1)</button>
-<button class="nav-btn" data-p="p6225">央视网 (1)</button>
-<button class="nav-btn" data-p="p655">厦门市人民政府 (1)</button>
-<button class="nav-btn" data-p="p48119">西安市住建局 (1)</button>
-<button class="nav-btn" data-p="p60023">西安市人民政府 (1)</button>
-<button class="nav-btn" data-p="p83047">三秦网 (1)</button>
-<button class="nav-btn" data-p="p2889">乐居财经 (1)</button>
-<button class="nav-btn" data-p="p30870">西安人社局 (1)</button>
-<button class="nav-btn" data-p="p51975">西安经开区官网 (1)</button>
-<button class="nav-btn" data-p="p58511">西安公安交警 (1)</button>
-<button class="nav-btn" data-p="p57052">新浪财经 (1)</button>
-<button class="nav-btn" data-p="p88399">吉林省人民政府 (1)</button>
-<button class="nav-btn" data-p="p64300">中国政府采购网 (1)</button>
-<button class="nav-btn" data-p="p11763">中国民航网 (1)</button>
-<button class="nav-btn" data-p="p34686">凤凰网陕西 (1)</button>
-<button class="nav-btn" data-p="p30567">西安高新区官网 (1)</button>
-<button class="nav-btn" data-p="p4247">陕西日报 (1)</button>
-<button class="nav-btn" data-p="p74805">陕西教育传媒网 (1)</button>
-<button class="nav-btn" data-p="p14270">红黑人口库 (1)</button>
-<button class="nav-btn" data-p="p28650">西安网 (1)</button>
-<button class="nav-btn" data-p="p58546">西安市纪委网站 (1)</button>
-<button class="nav-btn" data-p="p51808">西安市政府 (1)</button>
-<button class="nav-btn" data-p="p32043">陕西网 (1)</button></div></nav>
+<button class="nav-btn" data-p="p62509">今日头条 (39)</button>
+<button class="nav-btn" data-p="p55933">西安新闻网 (4)</button>
+<button class="nav-btn" data-p="p18213">腾讯新闻 (4)</button>
+<button class="nav-btn" data-p="p70695">西安中考网 (4)</button>
+<button class="nav-btn" data-p="p78899">西安本地宝 (3)</button>
+<button class="nav-btn" data-p="p51156">房天下 (2)</button>
+<button class="nav-btn" data-p="p76560">光明网 (2)</button>
+<button class="nav-btn" data-p="p35360">中国经济网 (2)</button>
+<button class="nav-btn" data-p="p347">陕西省医疗保障局 (2)</button>
+<button class="nav-btn" data-p="p35014">华商网 (2)</button>
+<button class="nav-btn" data-p="p71869">新城区人民政府 (2)</button>
+<button class="nav-btn" data-p="p37774">公共资源交易平台 (2)</button>
+<button class="nav-btn" data-p="p5987">幸福里 (1)</button>
+<button class="nav-btn" data-p="p13632">西安海关 (1)</button>
+<button class="nav-btn" data-p="p58042">三秦都市报 (1)</button>
+<button class="nav-btn" data-p="p5663">央视网 (1)</button>
+<button class="nav-btn" data-p="p25801">厦门市人民政府 (1)</button>
+<button class="nav-btn" data-p="p29080">西安市住建局 (1)</button>
+<button class="nav-btn" data-p="p94220">西安市人民政府 (1)</button>
+<button class="nav-btn" data-p="p30901">三秦网 (1)</button>
+<button class="nav-btn" data-p="p89557">乐居财经 (1)</button>
+<button class="nav-btn" data-p="p81041">西安人社局 (1)</button>
+<button class="nav-btn" data-p="p76175">西安经开区官网 (1)</button>
+<button class="nav-btn" data-p="p36980">西安公安交警 (1)</button>
+<button class="nav-btn" data-p="p81580">新浪财经 (1)</button>
+<button class="nav-btn" data-p="p52657">吉林省人民政府 (1)</button>
+<button class="nav-btn" data-p="p17203">中国政府采购网 (1)</button>
+<button class="nav-btn" data-p="p82516">中国民航网 (1)</button>
+<button class="nav-btn" data-p="p50138">凤凰网陕西 (1)</button>
+<button class="nav-btn" data-p="p96713">西安高新区官网 (1)</button>
+<button class="nav-btn" data-p="p80092">陕西日报 (1)</button>
+<button class="nav-btn" data-p="p48435">陕西教育传媒网 (1)</button>
+<button class="nav-btn" data-p="p95874">红黑人口库 (1)</button>
+<button class="nav-btn" data-p="p6484">西安网 (1)</button>
+<button class="nav-btn" data-p="p92463">西安市纪委网站 (1)</button>
+<button class="nav-btn" data-p="p27038">西安市政府 (1)</button>
+<button class="nav-btn" data-p="p67888">陕西网 (1)</button></div></nav>
 <div class="wrap"><div class="page active" id="summary"><div class="page-hd"><h2>📊 全网汇总 · 按推荐指数排序</h2><p>共 93 条，来自 37 个平台。推荐指数综合话题相关度、官方性、时效、热度计算。</p></div><div class="toolbar"><input id="search" placeholder="搜索标题/平台/关键词…" oninput="doSearch()"><select id="topicFilter" onchange="doSearch()"><option value="">全部话题</option><option>学区教育</option><option>钱政策</option><option>房价成交</option><option>规划区划</option><option>楼市政策</option><option>地铁交通</option><option>居住成本</option><option>借势热点</option></select></div><div class="cards" id="sumcards"><article class="card lv-a">
 <div class="card-top"><span class="rank">#1</span><span class="score">★★★★★ <b>94</b></span><span class="lv lv-a">强烈推荐</span></div>
 <h3><a href="https://m.xflapp.com/wind/city/2/xa" target="_blank" rel="noopener">西安12月二手房参考均价9899元/平，环比跌0.6%</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">幸福里</span><span class="date">2026-12-21</span></div>
 <p class="sum">全市二手参考均价9899元/㎡、同比跌7.4%，雁塔12198元/㎡最高</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>跌麻了！西安二手房均价9899元/平，还在跌~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交类（历史访问量最高档）+数字锚点9899元+价格跳水&#x27;跌0.6%&#x27;，命中3个高流量特征，全市跌7.4%正是业主最痛的点</div>
+</div>
 <a class="link" href="https://m.xflapp.com/wind/city/2/xa" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-a">
@@ -101,6 +110,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/22/content_7589287.htm" target="_blank" rel="noopener">陕西107个县(市、区)2025年GDP排名发布</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安新闻网</span><span class="date">2026-12-22</span></div>
 <p class="sum">雁塔区等7县区GDP超千亿，西安都市圈经济总量1.75万亿占全省47.8%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>陕西107县区GDP排名出炉！西安这几个区赢麻了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>榜单排名自带话题性+本地归属感，雁塔等7县区破千亿，可延伸到板块价值叙事</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/22/content_7589287.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-a">
@@ -108,6 +121,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721915378665832975/" target="_blank" rel="noopener">明年养老金提多少、怎么提、向谁倾斜?专家这样建议</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 09:15 · 96评</span></div>
 <p class="sum">明年提高养老金的信号已经相当明确。2026年中央经济工作会议在顶层部署中提出“适当提高城乡居民基础养老金和退休人员基本养老金”。财政部随后召开...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>定了！明年养老金这样涨，西安退休能多领多少~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金=钱政策强相关，影响面极大；&#x27;怎么提/向谁倾斜&#x27;切中退休人群核心关切</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721915378665832975/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-a">
@@ -115,6 +132,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721607914598744616/" target="_blank" rel="noopener">财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 13:15 · 2评</span></div>
 <p class="sum">为加强受灾群众基本生活保障,确保受灾群众安全温暖过冬,财政部、应急管理部积极组织开展全国受灾群众冬春救助工作,近日,下达36.6亿元中央冬春临时生...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>36.6亿！中央冬春救助资金下达，陕西这些人有份~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>数字锚点36.6亿+财政部官方源，民生救助话题热度高，但需如实转述不渲染</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721607914598744616/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-a">
@@ -122,6 +143,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.fang.com/top/esf-xian/TriDetail/d482c15663p1r6" target="_blank" rel="noopener">2026年12月西安二手房降价排行榜</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">房天下</span><span class="date">2026-12</span></div>
 <p class="sum">高新铂悦环比降5.86%居首，恬静园降4.85%、紫薇臻品降2.64%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安二手房降价榜！高新铂悦跌5.86%领跑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交+价格跳水+具体小区名，业主视角强，天然带讨论度和对号入座感</div>
+</div>
 <a class="link" href="https://m.fang.com/top/esf-xian/TriDetail/d482c15663p1r6" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-a">
@@ -129,6 +154,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.gmw.cn/2026-12/22/content_39164805.htm" target="_blank" rel="noopener">西迁精神成为立德树人的必修课</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">光明网</span><span class="date">2026-12-22</span></div>
 <p class="sum">光明日报报道西安交大西迁育人实践，近40万毕业生超半数扎根中西部</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>近40万毕业生扎根西部！西安交大西迁，藏着教育的另一种答案~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>光明网官方源+名校背书，话题偏软，适合做教育格局背景稿而非流量主打</div>
+</div>
 <a class="link" href="https://news.gmw.cn/2026-12/22/content_39164805.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -136,6 +165,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721777531174584860/" target="_blank" rel="noopener">2026年12月山东退休，工龄42年，账户15万，能领多高养老金待遇?</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 00:15</span></div>
 <p class="sum">近年来,随着社平工资增速的趋缓,养老金待遇也越来越稳定。 养老金高低的决定因素,工龄是最重要的一环。 工龄越长,养老金待遇会越高。 今天有一位山东...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>工龄42年账户15万，退休能领多少？算完沉默了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金算法类高关注，数字锚点密集，但要标注&#x27;山东案例&#x27;避免误导西安读者</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721777531174584860/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -143,6 +176,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721920869068587558/" target="_blank" rel="noopener">2027年度个税专项附加扣除信息确认即将在月底截止!一图了解如何操作</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">2027年度个税专项附加扣除信息确认即将在月底截止! 一图了解如何操作</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>12月31日截止！个税这笔不确认，明年工资少几百~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+紧迫感（截止）+切身利益，操作类刚需内容，转发率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721920869068587558/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -150,6 +187,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721925023757353526/" target="_blank" rel="noopener">个税确认12月31日截止!家有老人孩子的，这3处别填错</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">孩子已经满3岁了,但因为出生月份或者家庭安排,还没有正式进入幼儿园,中间这几个月还能不能享受个税扣除? 答案是可以。 根据税务部门的解答,孩子满3周...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税确认最后几天！家有老人孩子的，这3处别填错~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+数字（3处）+避坑视角，切中家庭痛点，实用性强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721925023757353526/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -157,6 +198,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721935917350388259/" target="_blank" rel="noopener">2027 养老金双涨定了!医保个人账户却不跟着涨，退休老人看懂利弊</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">最近大家都在关注民生利好:中央已经明确,2027 年适当提高退休人员基本养老金、城乡居民基础养老金,也就是大家说的养老金 “双涨”,同时政策方向明确...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>养老金双涨定了！医保却不跟着涨，退休老人看清利弊~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金+反差（双涨vs医保不涨）+退休视角，冲突感强，易引发讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721935917350388259/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -164,6 +209,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.fang.com/news/xian/daogou.html" target="_blank" rel="noopener">12月第2周西安新房价格14377元/平，环比持平</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">房天下</span><span class="date">2026-12-15</span></div>
 <p class="sum">周度新房均价14377元/㎡持平，曲江23395元/㎡、高新20880元/㎡</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安新房14377元/平！曲江2.3万、高新2.08万，你还买得起吗~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交+数字锚点+分区对比，业主/购房者视角，天然带地域比较</div>
+</div>
 <a class="link" href="https://m.fang.com/news/xian/daogou.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -171,6 +220,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="http://xian.customs.gov.cn/" target="_blank" rel="noopener">前11月西安进出口总值突破9000亿元 居副省级第四</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安海关</span><span class="date">2026-12-15</span></div>
 <p class="sum">前11月进出口突破9000亿，同期陕西进出口首破万亿居全国第十</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>增速124%全国第一！西安进出口破9000亿，这座城要起飞~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据（用户新增话题类型）+数字锚点+排名，本地自豪感强，可带动板块价值叙事</div>
+</div>
 <a class="link" href="http://xian.customs.gov.cn/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -178,6 +231,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261218A0GV7R00" target="_blank" rel="noopener">5盘上新，115㎡竟做五室？</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">腾讯新闻</span><span class="date">2026-12-18</span></div>
 <p class="sum">西安5盘746套取证，均价1.46-1.89万/㎡，含龙腾铂悦学府、德通映锦庭等四代宅</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>115㎡做五室！西安5盘上新，得房率卷到没朋友~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>四代宅+得房率+数字锚点，产品内卷话题，改善客群关注度高</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261218A0GV7R00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -185,6 +242,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/20/content_7588472.htm" target="_blank" rel="noopener">万亿之后看厚度——2026西安经济新动能观察</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安新闻网</span><span class="date">2026-12-20</span></div>
 <p class="sum">1-10月西安规上智能手机产量增26.3%、集成电路增37.2%、锂电池增58.0%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>GDP破万亿后看什么？西安这些产业增速藏不住了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+产业观察，智能手机/集成电路/锂电池增速亮眼，适合做发展叙事</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/20/content_7588472.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -192,6 +253,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721567062820225574/" target="_blank" rel="noopener">个税大涨22.3%，普通人税变重了吗?</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 09:44</span></div>
 <p class="sum">官方数据也显示,个税高度集中在头部人群:年收入前1%的人贡献五成以上,前10%贡献约九成;12万元以下群体扣完减除费用、社保和专项附加扣除后,大多不用...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税大涨22.3%！普通人税变重了吗？官方数据说话~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+数字锚点+悬念，个税集中度话题敏感，需客观引用官方数据</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721567062820225574/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -199,6 +264,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721573047282450985/" target="_blank" rel="noopener">个税确认12月31日截止，不点工资会少吗</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">每年12月都有人栽在这件小事上:个税专项附加扣除没确认,明年1月工资到手少了一截,还以为是单位算错了。 2027年度专项附加扣除信息确认,12月1日到12月..</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税不确认，明年1月工资少一截！很多人栽在这~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+切身利益+避坑，操作刚需，紧迫感强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721573047282450985/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -206,6 +275,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721930526046650915/" target="_blank" rel="noopener">涨养老金 稳房地产 明年经济的确定性!</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15 · 2评</span></div>
 <p class="sum">按照中央经济工作会议的精神,明年还要进一步提高城乡居民的基础养老金水平,从中央和地方财政都要进一步加大对于城乡居民基础养老金的投入力度。 退休...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>涨养老金、稳房地产！明年的确定性都在这了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策组合拳+官方定调，养老金与房产双重相关，宏观向但落点清晰</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721930526046650915/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -213,6 +286,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://epaper.sanqin.com/html/202612/22/content_2594208.html" target="_blank" rel="noopener">西安税务云端开讲 为缴费人答疑</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">三秦都市报</span><span class="date">2026-12-22</span></div>
 <p class="sum">社保缴费基数执行新上下限、2027年度居民医保12月25日截止缴费，直播答疑321个问题</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>社保缴费基数变了！居民医保12月25日截止，别错过~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+截止日期+社保医保，实操信息，本地刚需</div>
+</div>
 <a class="link" href="https://epaper.sanqin.com/html/202612/22/content_2594208.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -220,6 +297,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.ce.cn/xwzx/shgj/gdxw/202612/t20261222_3338017.shtml" target="_blank" rel="noopener">西安：千年传承文脉绵长，古今交融活力澎湃</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">中国经济网</span><span class="date">2026-12-22</span></div>
 <p class="sum">中欧班列年内开行5804列创新高，前三季度进出口7644.1亿增115.5%居副省级首位</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>中欧班列5804列！西安外贸增速115%居副省级首位~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+数字锚点+排名，本地自豪感，标题需从原文提炼经济亮点</div>
+</div>
 <a class="link" href="https://www.ce.cn/xwzx/shgj/gdxw/202612/t20261222_3338017.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -227,6 +308,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721702781815439882/" target="_blank" rel="noopener">西安和长沙，GDP差1835亿，但真正拉开差距的，是普通人兜里的钱</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">今日头条</span><span class="date">12-21 19:15 · 12评</span></div>
 <p class="sum">2025年,长沙GDP 15737.82亿元,西安13902.67亿元,长沙领先1835亿元。 如果只看这一个数字,答案似乎很干脆。 但“综合实力”从来不是GD</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安VS长沙差1835亿！真正拉开差距的，是兜里的钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市对比+数字锚点+切入居民收入，冲突感+本地认同，易引发讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721702781815439882/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -234,6 +319,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721761748113441322/" target="_blank" rel="noopener">西安学区图谱·经开区学区图，来看城北谁是王牌</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-22 00:15 · 1评</span></div>
 <p class="sum">这期把西安经开区2026 年的学区表拆成了 9 张图。 西安学区图谱 · 浐灞学区与房价,9张图对照看 西安学区图谱·曲江篇 西安学区图谱·港务区篇 西安...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>城北谁是王牌？西安经开区学区图，家长速查~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育（流量基本盘）+家长视角+实用图谱，转发收藏率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721761748113441322/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -241,6 +330,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721577100095816219/" target="_blank" rel="noopener">明年，国家将提高养老金</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 10:23 · 5评</span></div>
 <p class="sum">中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示,2027年,国家将适当提高城乡居民基础养老金和退休人员基本养老金,并向待遇较低的群体...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>明年国家要给养老金&#x27;提档&#x27;！西安退休的注意了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金强相关+官方表态，影响面广，需以官方口径为准</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721577100095816219/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -248,6 +341,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721585107278103080/" target="_blank" rel="noopener">个税扣除信息确认热点问答之一:子女教育篇</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">2027年度个税专项附加扣除信息确认正在进行我们梳理了子女教育专项附加扣除热点问答希望对您有所帮助1.子女的范围包括哪些?答:子女包括婚生子女、非...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税子女教育扣除怎么填？一篇讲清，别少领钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+操作指南+家庭视角，刚需实用内容</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721585107278103080/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -255,6 +352,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721659932554084883/" target="_blank" rel="noopener">明年国家将适当提高城乡居民基础养老金和退休人员基本养老金</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 16:15 · 2评</span></div>
 <p class="sum">中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示,2027年,国家将适当提高城乡居民基础养老金和退休人员基本养老金,并向待遇较低的群体...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>养老金两类都要涨！中央财办定调，向低待遇倾斜~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金强相关+官方权威源，定调类信息，需准确转述</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721659932554084883/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -262,6 +363,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721586099692388898/" target="_blank" rel="noopener">个税扣除信息确认热点问答之二:继续教育篇</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 17:15</span></div>
 <p class="sum">答:根据《个人所得税专项附加扣除暂行办法》,纳税人接受学历继续教育,可以按照每月400元的标准扣除,全年共计4800元;在同年又取得技能人员职业资格证...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>继续教育也能抵个税！每月400元，很多人不知道~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+数字锚点+信息差，实操类内容，针对性人群强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721586099692388898/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -269,6 +374,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721666102018851382/" target="_blank" rel="noopener">西安住房公积金管理中心最新通告</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 18:15</span></div>
 <p class="sum">12月21日西安住房公积金管理中心发布关于住房公积金年度会计决算停业的通告详情如下↓↓↓来源:西安住房公积金管理中心 责编:赵曦</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安公积金中心通告！年度决算停业，办理别跑空~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+本地官方+办事避坑，影响办理人群，需说明停业时段</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721666102018851382/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -276,6 +385,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721693995499307571/" target="_blank" rel="noopener">年底在西安买房，越着急越容易错!</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">今日头条</span><span class="date">12-21 20:15</span></div>
 <p class="sum">各区域买房又要如何选择?今天就一起来看看。面积·价格一年来到底变了多少从月初至今,西安共计有近20盘次取证并开启销售,其中长安的春知海棠和曲江的...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>年底在西安买房，越急越容易踩坑！区域怎么选看这~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交+买房避坑+业主视角，决策类内容，实用性强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721693995499307571/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -283,6 +396,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://ybj.shaanxi.gov.cn/sy/ybyw/gjybdt/202612/t20261221_3740693.html" target="_blank" rel="noopener">医保钱包操作指南：职工医保个账跨省共济</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">陕西省医疗保障局</span><span class="date">2026-12-21</span></div>
 <p class="sum">12月8日起取消个人账户1000元最低余额限制，全部余额可跨省共济给近亲属</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>医保个账能跨省给家人了！1000元余额限制取消~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+医保+操作指南，家庭共济实用 information，转发率高</div>
+</div>
 <a class="link" href="https://ybj.shaanxi.gov.cn/sy/ybyw/gjybdt/202612/t20261221_3740693.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -290,6 +407,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://big5.cctv.com/gate/big5/news.cctv.cn/2026/12/21/ARTIqRD1O6ZVUwvregSicEXe261221.shtml" target="_blank" rel="noopener">声音·这场年会信息量大！就业养老生育住房</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">央视网</span><span class="date">2026-12-21</span></div>
 <p class="sum">第18届中国经济年会明确2027年提高养老金向低待遇倾斜、打通住房卖旧买新通道</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>养老金向低待遇倾斜！这场年会透露明年住房信号~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+官方年会+养老金住房双相关，宏观定调需准确提炼</div>
+</div>
 <a class="link" href="https://big5.cctv.com/gate/big5/news.cctv.cn/2026/12/21/ARTIqRD1O6ZVUwvregSicEXe261221.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -297,6 +418,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721446475716133404/" target="_blank" rel="noopener">别再乱择校了!西安真正能冲高考的综合高中都在这了</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-21 01:56</span></div>
 <p class="sum">特意给大家筛出西安5所主打高考升学、办学口碑实打实的优质综合高中,按需选不踩坑: 第一名,西安大唐综合高中 ✅ 纯文化课冲高分,与西安高新唐南中学...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>别乱择校！西安这5所高中真能冲高考，按需选不踩坑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育（流量基本盘）+数字锚点+择校避坑，家长刚需，收藏率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721446475716133404/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -304,6 +429,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721648441192989247/" target="_blank" rel="noopener">陕西:西安两所学校办学许可证废止，已无实际办学行为</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-21 17:15</span></div>
 <p class="sum">12月18日,西安市教育局网站发布两所民办学校办学许可证废止的公告。西安市教育局关于西安同仁蒙正学校民办学校办学许可证废止的公告西安同仁蒙正学校...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安2所学校办学许可证废止！家长速查别踩坑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+学校关停+家长视角，敏感信息需客观引用教育局公告</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721648441192989247/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -311,6 +440,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721908693792506419/" target="_blank" rel="noopener">年末关键节点!个人养老金，上新</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 08:15</span></div>
 <p class="sum">与此同时,多家公募集中增设个人养老金Y份额,以二级债基为代表的“固收+”产品持续上新,个人养老金基金供给不断扩容、走向提质,进一步完善养老第三支...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个人养老金上新！年末这个节点，存钱还是省钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金+理财+年末节点，钱政策延伸，需客观不诱导</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721908693792506419/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -318,6 +451,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721910161232642601/" target="_blank" rel="noopener">新闻1+1丨涨养老金 稳房地产 明年经济的确定性!</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 09:15 · 3评</span></div>
 <p class="sum">明年国家将适当提高养老金,向待遇较低群体倾斜;多措并举扩需求,打通住房卖旧买新通道。 基础养老金与基本养老金有何区别? 中国社会保障学会副会长 浙...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>涨养老金、稳房地产！明年的确定性都在这了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策组合拳+官方定调，养老金与房产双重相关，宏观向但落点清晰</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721910161232642601/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -325,6 +462,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721746807256072738/" target="_blank" rel="noopener">机场在自家地界、地铁通进老城，紧挨西安的咸阳是沾光还是吃亏</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">对不少住在这里的上班族来说,早晨的节奏从地铁站开始。 2023年9月21日,西安地铁1号线三期开通初期运营,全长10.61公里、设7座车站,从沣河森林公园下穿.</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>机场在门口地铁通老城！紧挨西安的咸阳是沾光还是吃亏~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+同城化+悬念，冲突感强，易引发区域讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721746807256072738/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -332,6 +473,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xm.gov.cn/jdhy/rdhy/202612/t20261202_3028662.htm" target="_blank" rel="noopener">这些信息将影响明年个税扣缴</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">厦门市人民政府</span><span class="date">2026-12-02</span></div>
 <p class="sum">12月1-31日确认2027年度专项附加扣除，含住房贷款利息每月1000元、住房租金分档</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>房贷利息每月扣1000！明年个税这些项别填错~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+房贷相关+数字锚点，购房者切身利益，实用性强</div>
+</div>
 <a class="link" href="https://www.xm.gov.cn/jdhy/rdhy/202612/t20261202_3028662.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -339,6 +484,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://zjj.xa.gov.cn/zw/zfxxgkml/zwxx/gsgg/qtgsgg/2130112554290237441.html" target="_blank" rel="noopener">西安市卖旧买新购房补贴名单第三批次公示</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安市住建局</span><span class="date">2026-12-07</span></div>
 <p class="sum">292户符合条件，申请补贴525.735万元，公示期12月8-10日</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>卖旧买新补贴名单公示！292户共领525万~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>楼市政策+数字锚点+购房补贴，直接影响买房人，需客观列公示</div>
+</div>
 <a class="link" href="https://zjj.xa.gov.cn/zw/zfxxgkml/zwxx/gsgg/qtgsgg/2130112554290237441.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -346,6 +495,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xa.gov.cn/xw/zwzx/msyw/2131200025555935234.html" target="_blank" rel="noopener">西安城乡居民医保集中缴费12月25日截止</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安市人民政府</span><span class="date">2026-12-10</span></div>
 <p class="sum">12月25日截止，错过补缴设等待期；职工医保参保人可用家庭共济为家人代缴</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>医保缴费12月25日截止！错过要等，家人还能代缴~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+截止日期+医保，本地刚需，紧迫感强</div>
+</div>
 <a class="link" href="https://www.xa.gov.cn/xw/zwzx/msyw/2131200025555935234.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -353,6 +506,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261214_3330140.shtml" target="_blank" rel="noopener">中央财办详解中央经济工作会议精神</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">中国经济网</span><span class="date">2026-12-14</span></div>
 <p class="sum">明确明年适当提高两类养老金并向低待遇群体倾斜，打通住房卖旧买新通道</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>中央财办定调！养老金向低待遇倾斜，住房卖旧买新要打通~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+最高权威源+双主题，宏观定调需准确引用</div>
+</div>
 <a class="link" href="https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261214_3330140.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -360,6 +517,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.sanqin.com/2026-12/16/content_20229504.html" target="_blank" rel="noopener">西安公积金单位暂存款退回办理要求出炉</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">三秦网</span><span class="date">2026-12-16</span></div>
 <p class="sum">单位申请暂存款退回需提交盖章情况说明，公积金中心五类情形下可直接原路退款</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>公积金暂存款能退了！西安5种情形可原路退回~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+办事指南+数字，实用信息，影响办理人群</div>
+</div>
 <a class="link" href="https://www.sanqin.com/2026-12/16/content_20229504.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -367,6 +528,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.lejucaijing.com/news-7539157432024102634.html" target="_blank" rel="noopener">春晓海棠实景示范区12月22日开放 常宁新区四代宅</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">乐居财经</span><span class="date">2026-12-17</span></div>
 <p class="sum">常宁新区100-199㎡第四代住宅，得房率约105%-111%，12月22日开放实景示范区</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>得房率105%-111%！西安常宁新区四代宅实景开放~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>四代宅+得房率数字锚点+实景，改善客群关注，注意软文边界</div>
+</div>
 <a class="link" href="https://www.lejucaijing.com/news-7539157432024102634.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -374,6 +539,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/17/content_7586340.htm" target="_blank" rel="noopener">在经济转型中筑牢发展根基</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安新闻网</span><span class="date">2026-12-17</span></div>
 <p class="sum">前三季度西安GDP 9946.15亿元增2.1%，住房供需与产业就业支撑需协同</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安GDP 9946亿增2.1%！增速放缓背后藏着什么~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+数字锚点，宏观产业观察，适合做发展叙事</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/17/content_7586340.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -381,6 +550,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xahrss.xa.gov.cn/hdjl/wszx/2133748640982761473.html" target="_blank" rel="noopener">咨询西安市产假时长及产假薪资（官方答复）</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安人社局</span><span class="date">2026-12-18</span></div>
 <p class="sum">西安产假158天或168天，生育津贴不足本人工资部分由用人单位补足</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安产假158或168天！生育津贴不够，单位要补~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+生育+数字锚点+权益，职场女性关注，实用性强</div>
+</div>
 <a class="link" href="https://xahrss.xa.gov.cn/hdjl/wszx/2133748640982761473.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -388,6 +561,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721607812626891290/" target="_blank" rel="noopener">买房、卖房、租房涉税详解!契税、增值税、房产税、个税一次讲透</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 14:15</span></div>
 <p class="sum">租房有没有隐形税费? 个税汇算该怎么扣? 今天从买房、卖房、租房三个场景,把个人住房涉及的契税、增值税、房产税、个人所得税全部梳理清楚,看完再也...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>买房卖房租房涉税一次讲透！契税增值税个税都在这~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+购房税费+全景指南，购房者刚需，收藏率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721607812626891290/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -395,6 +572,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721647365450433060/" target="_blank" rel="noopener">西安住房公积金管理中心通告</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 16:15 · 2评</span></div>
 <p class="sum">12月21日西安住房公积金管理中心发布关于住房公积金年度会计决算停业的通告详情如下↓↓↓来源 | 西安住房公积金管理中心</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安公积金中心通告！年度决算停业，办理别跑空~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+本地官方+办事避坑，与上一条重复，成稿择一</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721647365450433060/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -402,6 +583,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721668964757127709/" target="_blank" rel="noopener">个税怎么交?跟你说明白</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 18:15</span></div>
 <p class="sum">一、个税怎么算(工资为例) 公式(按月预扣): - 应纳税所得额 = 工资 − 5000(起征点) − 三险一金 − 专项附加扣除(子女教育、房贷/房租、赡养老</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税怎么算？一篇讲明白，工资到手不再迷糊~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+操作科普，实用性强，适合做基础知识稿</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721668964757127709/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -409,6 +594,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721681177115787795/" target="_blank" rel="noopener">【关注】避开申报误区!房产税和城镇土地使用税实务答疑</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 19:15</span></div>
 <p class="sum">申税小微,我们公司既有自有厂房、地下车库,也有对外出租、无租使用房产土地的情形,能帮我梳理一下房土两税申报的提示提醒吗? 收到! 今天,我们就来梳...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>房产税这些申报误区别踩！很多人白交钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+房产税+避坑，企业主/房东关注，需客观引用税务口径</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721681177115787795/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -416,6 +605,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xa.bendibao.com/edu/2026121/155662.shtm" target="_blank" rel="noopener">西安市第三中学教育集团2027年义务段招生入学预警</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安本地宝</span><span class="date">2026-12-01</span></div>
 <p class="sum">碑林三中学区购房落户持续增长，超计划按落户先后排序、统筹分流</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安三中2027预警！房户一致也可能被统筹，家长注意~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育（流量基本盘）+学位预警+落户红线，家长强关注，敏感需准确</div>
+</div>
 <a class="link" href="https://xa.bendibao.com/edu/2026121/155662.shtm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -423,6 +616,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.xa.bendibao.com/news/155776.shtm" target="_blank" rel="noopener">西安高新区第三初级中学2027年招生入学预警</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安本地宝</span><span class="date">2026-12-08</span></div>
 <p class="sum">房户一致适龄儿童数已超可供给学位，预警后购房落户者统筹分流、2027年借址过渡</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>高新三初2027预警！房户一致超学位，购房落户要趁早~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+学位预警+高新名校，家长强关注，需准确引用官方</div>
+</div>
 <a class="link" href="https://m.xa.bendibao.com/news/155776.shtm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -430,6 +627,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xazgk.com/xsc/21485.html" target="_blank" rel="noopener">陕西18所高中拟入选全省第二批科学教育特色高中建设试点名单公示</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-15</span></div>
 <p class="sum">西工大附中等18所高中拟入选，公示期12-15至12-21，影响高中择校格局</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西工大附中等18所高中入选！陕西科学教育试点公示~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+名校+数字锚点，择校参考，需注明公示期与不确定性</div>
+</div>
 <a class="link" href="https://www.xazgk.com/xsc/21485.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -437,6 +638,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xazgk.com/xydt" target="_blank" rel="noopener">西安高新一中国际班学子斩获杜克大学等Offer</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-17</span></div>
 <p class="sum">2027届海外申请季，高新一中国际班再添杜克等名校提前录取</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>高新一中国际班斩获杜克Offer！西安教育的另一面~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+名校+校友荣光，话题偏软，适合做教育成果稿</div>
+</div>
 <a class="link" href="https://xazgk.com/xydt" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -444,6 +649,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xazgk.com/xydt" target="_blank" rel="noopener">西安市第三中学24名教师荣获市区级教学能手称号</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-17</span></div>
 <p class="sum">三中24名教师获市区级教学能手，师资实力释放积极信号</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>三中24名教师获市区级能手！师资信号家长要看懂~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+师资实力，背景向，可结合学区选择做软性内容</div>
+</div>
 <a class="link" href="https://xazgk.com/xydt" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -451,6 +660,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xazgk.com/xydt" target="_blank" rel="noopener">灞桥区建设全国中小学科学教育实验区推进会召开</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-18</span></div>
 <p class="sum">灞桥区推进全国中小学科学教育实验区建设，区域教育资源升级</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>灞桥区建全国科学教育实验区！区域教育资源再升级~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+区域教育升级，背景向，适合做板块教育配套叙事</div>
+</div>
 <a class="link" href="https://xazgk.com/xydt" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -458,6 +671,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xetdz.xa.gov.cn/xwzx/tpxw/2133744804704563201.html" target="_blank" rel="noopener">13个生产性服务业项目落地经开</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">西安经开区官网</span><span class="date">2026-12-17</span></div>
 <p class="sum">华测检测、七牛云、智算中心等13项目集中签约，涵盖研发设计与算力服务</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>13个项目落地经开！华测七牛云智算中心签约~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+产业项目+数字锚点，产业布局向，可带动板块价值叙事</div>
+</div>
 <a class="link" href="https://xetdz.xa.gov.cn/xwzx/tpxw/2133744804704563201.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -465,6 +682,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721592629225472539/" target="_blank" rel="noopener">外贸20强城市名单出炉:西安跑出124%的加速度，内陆正在改写版图</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">很多人下意识觉得,外贸大户永远扎堆在沿海,中西部只能靠边站。可2026年1至11月进出口前二十城市榜单一出,不少人的认知被直接刷新:西安以9903.3亿元、..</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>增速124%全国第一！西安外贸跑出加速度，内陆改写版图~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+数字锚点+排名，本地自豪感，用户新增话题类型</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721592629225472539/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -472,6 +693,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://mp.weixin.qq.com/s?__biz=MzA3MDg2NDkwNw==&amp;mid=2655441811&amp;idx=3&amp;sn=75263dec2da9ff5f923a150c59653baf" target="_blank" rel="noopener">出行早知道｜12月22日（限行、天气）</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">西安公安交警</span><span class="date">2026-12-22</span></div>
 <p class="sum">今日限行尾号2和7（7:00-20:00），24-25日降温吹风、24日前轻中度污染</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>今日限行2和7！22日出行天气全知道~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+限行+天气，本地刚需信息，时效性强</div>
+</div>
 <a class="link" href="https://mp.weixin.qq.com/s?__biz=MzA3MDg2NDkwNw==&amp;mid=2655441811&amp;idx=3&amp;sn=75263dec2da9ff5f923a150c59653baf" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -479,6 +704,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261220A083NJ00" target="_blank" rel="noopener">西安以真金白银持续激活城市消费活力</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">腾讯新闻</span><span class="date">2026-12-20</span></div>
 <p class="sum">以旧换新补贴+消费券联动，雁塔投放千万元级消费券，宜家客流同比涨110%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>雁塔投放千万消费券！以旧换新补贴，西安人速领~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+补贴发钱+数字锚点，家庭消费关注，实用性强</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261220A083NJ00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -486,6 +715,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://finance.sina.cn/2026-12-20/detail-inkeurzp8108883.d.html" target="_blank" rel="noopener">2026年育儿补贴申领即将截止</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">新浪财经</span><span class="date">2026-12-20</span></div>
 <p class="sum">育儿补贴12月31日截止、逾期视为放弃，每孩每年3600元，陕西可秦务员App申领</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>育儿补贴12月31日截止！每孩3600元，逾期作废~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+生育补贴+截止日期，家庭刚需，紧迫感强</div>
+</div>
 <a class="link" href="https://finance.sina.cn/2026-12-20/detail-inkeurzp8108883.d.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -493,6 +726,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721553197835305481/" target="_blank" rel="noopener">新增603项医疗服务价格项目 陕西多举措推动医保政策落地见效</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 08:50</span></div>
 <p class="sum">12月20日,在西安市新城区老百姓大药房集采药品销售专区,市民在选购药品。 本报记者 李旭佳摄本报记者 陈嘉 李旭佳12月9日晚上,榆林零下十几摄氏度。...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>陕西新增603项医疗服务价格项目！医保这样变~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+医保+数字锚点，民生关注，需客观引用官方</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721553197835305481/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -500,6 +737,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721583208512406079/" target="_blank" rel="noopener">西安城市环线临潼经高陵至机场段，即将开工建设!</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">西安城市环线临潼经高陵至机场段将于2027年开工建设↓↓↓记者从陕西交控集团了解到,西安城市环线临潼经高陵至机场段高速公路将于明年开工建设。西安...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安城市环线要通机场！临潼经高陵段2027开工~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+环线+机场，区域交通利好，沿线板块关注</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721583208512406079/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -507,6 +748,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.hsw.cn/system/2026/1221/1982901.shtml" target="_blank" rel="noopener">今天起退役军人免费乘坐西安地铁、公交</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">华商网</span><span class="date">2026-12-21</span></div>
 <p class="sum">西安作为首期开通城市启动试运行，地铁站内持证扫码即可免费乘车</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>退役军人免费坐西安地铁公交！今天起持证扫码~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+优待政策，拥军话题正向，实用信息</div>
+</div>
 <a class="link" href="https://news.hsw.cn/system/2026/1221/1982901.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -514,6 +759,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://ybj.shaanxi.gov.cn/sy/szfxx/202612/t20261221_3740671.html" target="_blank" rel="noopener">陕西多举措推动医保政策落地见效</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">陕西省医疗保障局</span><span class="date">2026-12-21</span></div>
 <p class="sum">新增603项医疗服务价格项目、集采药品累计1551个，居民医保个人缴费稳定400元/年</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>医保个账能跨省共济了！陕西新增603项服务价格~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+医保+数字锚点，家庭共济实用，转发率高</div>
+</div>
 <a class="link" href="https://ybj.shaanxi.gov.cn/sy/szfxx/202612/t20261221_3740671.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -521,6 +770,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xxgk.jl.gov.cn/szf/gkml/202612/t20261221_9767617.html" target="_blank" rel="noopener">吉林省修订房产税实施细则 2027年起实施</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">吉林省人民政府</span><span class="date">2026-12-21</span></div>
 <p class="sum">个人所有非营业用房仍免税，按原值减除30%后余值1.2%计征</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>吉林房产税细则2027实施！西安会不会跟？专家解读~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房产税+外地政策+悬念，话题敏感需客观，勿制造恐慌</div>
+</div>
 <a class="link" href="https://xxgk.jl.gov.cn/szf/gkml/202612/t20261221_9767617.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -528,6 +781,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261221_27916618.htm" target="_blank" rel="noopener">西工大项目东马坊村局部搬迁拆除及垃圾清运工程招标</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">中国政府采购网</span><span class="date">2026-12-21</span></div>
 <p class="sum">长安区高桥街道西工大征地涉及东马坊村局部搬迁拆除启动招标，12/22起取文件</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西工大征地启动！东马坊村局部搬迁拆除招标~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+名校+征地，区域发展向，需客观引用招标公告</div>
+</div>
 <a class="link" href="https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261221_27916618.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -535,6 +792,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="http://www.caacnews.com.cn/1/5/202612/t20261221_1399122.html" target="_blank" rel="noopener">西安咸阳机场航空器除冰效能再升级</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">中国民航网</span><span class="date">2026-12-21</span></div>
 <p class="sum">今冬首场降雪以来累计完成航班除冰1250架次，推行定点慢车除冰新模式</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>今冬首场雪！西安机场除冰1250架次，出行注意~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+机场+数字锚点，出行实用，时效性强</div>
+</div>
 <a class="link" href="http://www.caacnews.com.cn/1/5/202612/t20261221_1399122.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -542,6 +803,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://sn.ifeng.com/c/8z2Rs7xCztQ" target="_blank" rel="noopener">西安发布重污染天气橙色预警 中小学减少户外活动</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">凤凰网陕西</span><span class="date">2026-12-21</span></div>
 <p class="sum">预警要求中小学幼儿园减少或停止户外活动，及时开启空气净化装置</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>重污染橙色预警！西安中小学减少户外活动~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+民生+家长关注，需客观转述预警要求</div>
+</div>
 <a class="link" href="https://sn.ifeng.com/c/8z2Rs7xCztQ" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -549,6 +814,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721579672119345683/" target="_blank" rel="noopener">刚刚 最新房贷利率发布!西安楼市</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 12:15 · 2评</span></div>
 <p class="sum">刚刚,LPR正式落地,本月依旧按兵不动,大家期盼的房贷降息,又一次落空。 而... 目前,西安商业贷款利率为3.15%,即LPR-35BP,公积金贷款首套2.6</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>LPR又没降！西安房贷利率3.15%，有人2.15%~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房贷利率+反差+业主视角，购房者强关注，需核实数据</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721579672119345683/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -556,6 +825,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721759495986151962/" target="_blank" rel="noopener">西安公交地铁两项优待，周边县域老乡多留意</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-22 00:15</span></div>
 <p class="sum">最近西安公交和地铁更新了优待政策,住在西安周边县里的朋友,确实能享受到实实在在的便利。今天跟大家好好聊聊这两件事。先说退役军人这块。手里有退...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安公交地铁两项优待！周边县域老乡别错过~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+优待政策+县域视角，实用信息</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721759495986151962/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -563,6 +836,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721808275344015923/" target="_blank" rel="noopener">财政部发布2026年1—11月财政收支情况</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 02:15 · 4评</span></div>
 <p class="sum">来源:财政部 编辑:牧鱼 《新理财》2027全年纸质杂志开始征订啦! (点击海报可直接在线订购) 交流、合作、投稿、版权,请加微信:cfo920 声明:“新理财</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>财政部数据出炉！1-11月收支情况，钱都花哪了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+财政部权威源，宏观财政向，需客观转述</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721808275344015923/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -570,6 +847,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xincheng.gov.cn/zwgk/zdxxgk/ggqsydwxxgkml/gr/1.html" target="_blank" rel="noopener">供热信息公开目录（12月22日更新）</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">新城区人民政府</span><span class="date">2026-12-22</span></div>
 <p class="sum">居民供热5.8元/月·㎡、非居民7.5元/月·㎡及缴费方式</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安暖气费5.8元/月·㎡！供热价格缴费方式全公开~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+暖气费+数字锚点，冬季民生刚需，实用性强</div>
+</div>
 <a class="link" href="https://www.xincheng.gov.cn/zwgk/zdxxgk/ggqsydwxxgkml/gr/1.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -577,6 +858,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002001/20261210/ffefd1a5-aa24-462f-9b7b-76fa99b204f0.html" target="_blank" rel="noopener">西安市国有建设用地挂牌出让公告（26号）</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">公共资源交易平台</span><span class="date">2026-12-10</span></div>
 <p class="sum">6宗地挂牌（3经营性+3产业），未央41亩住宅地起始价4.08亿，12月30日起报价</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安挂牌6宗地！未央41亩住宅地起价4.08亿~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+土拍+数字锚点，楼市源头，影响板块预期</div>
+</div>
 <a class="link" href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002001/20261210/ffefd1a5-aa24-462f-9b7b-76fa99b204f0.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -584,6 +869,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xdz.xa.gov.cn/web_files/xdz/file/2026/12/11/202612110950590617217.pdf" target="_blank" rel="noopener">征地补偿安置公告 西(高新)征补告字〔2026〕第17号</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">西安高新区官网</span><span class="date">2026-12-11</span></div>
 <p class="sum">兴隆、细柳街办征地，补偿登记截至2027/1/2，长安区6.5万/人社保标准</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>高新征地补偿公示！兴隆细柳社保标准6.5万/人~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+征地+补偿数字，涉及人群强关注，需客观引用公告</div>
+</div>
 <a class="link" href="https://xdz.xa.gov.cn/web_files/xdz/file/2026/12/11/202612110950590617217.pdf" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -591,6 +880,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002002/20261217/fda8a412-05b2-4d42-91b4-3910f94273ee.html" target="_blank" rel="noopener">西安市国有建设用地挂牌出让结果公告（17号）</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">公共资源交易平台</span><span class="date">2026-12-16</span></div>
 <p class="sum">5宗产业用地成交，含铂力特4571万、西部卫星4313万等</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安5宗产业地成交！铂力特西部卫星拿地~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+土拍结果+企业名，产业布局向</div>
+</div>
 <a class="link" href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002002/20261217/fda8a412-05b2-4d42-91b4-3910f94273ee.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -598,6 +891,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://difang.gmw.cn/sn/2026-12/17/content_39158457.htm" target="_blank" rel="noopener">以绿色项目守护西安蓝：地铁5、6号线西工大站一体化改造</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">光明网</span><span class="date">2026-12-17</span></div>
 <p class="sum">西工大站一体化改造用基坑气膜抑尘降噪，计划年底竣工打通地铁与商圈高校连通</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>地铁5、6号线西工大站改造！年底竣工打通商圈高校~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+站点改造+高校，区域交通利好</div>
+</div>
 <a class="link" href="https://difang.gmw.cn/sn/2026-12/17/content_39158457.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -605,6 +902,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://esb.sxdaily.com.cn/pc/content/202612/18/content_2594052.html" target="_blank" rel="noopener">西安咸阳国际机场中转服务再升级</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">陕西日报</span><span class="date">2026-12-18</span></div>
 <p class="sum">截至11月底年运送旅客4342.2万人次、中转589.6万人次占比近14%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安机场中转旅客589万！服务再升级，出行更方便~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+机场+数字锚点，出行向，实用信息</div>
+</div>
 <a class="link" href="https://esb.sxdaily.com.cn/pc/content/202612/18/content_2594052.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -612,6 +913,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721612623409644075/" target="_blank" rel="noopener">西安修地铁总挖出古墓?官方辟谣过多次，真实流程反过来</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 14:15</span></div>
 <p class="sum">网上隔一阵就传一次,说西安哪条地铁施工又挖出古墓,文物局进驻,工期要拖。 这事人民日报客户端和央视都专门辟过谣,真实的流程跟传的正好反过来:不是...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安地铁挖出古墓？官方辟谣多次，真实流程是这样~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+辟谣+悬念，话题性强，需以官方口径为准</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721612623409644075/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -619,6 +924,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721710179225436687/" target="_blank" rel="noopener">LPR19个月纹丝不动!西安房贷利率3.15%，有人却能拿到2.15%?</a> <span class="ai">⚠️AI号</span></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 21:15</span></div>
 <p class="sum">然后呢还有西安啊,首套房的商业贷款,有了这个财政贴息之后。 实际的房贷利率,也下降了不少。 没错没错,这个政策变化其实对很多想要买房的人来说还是...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>LPR19个月没动！西安房贷3.15%，有人拿到2.15%~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房贷利率+数字锚点+反差，购房者强关注，注意核实</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721710179225436687/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -626,6 +935,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721730020980343357/" target="_blank" rel="noopener">西安机场一别，张学良失去54年自由，看懂才知他的无奈</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 22:15</span></div>
 <p class="sum">1936年12月25日下午,西安机场螺旋桨已经转起,一架运输机即将升空。 张学良独自踏上舷梯,周恩来骑车赶往跑道,喊声被风卷碎,机上的人没有回头。 这一走...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安机场一别，张学良失去54年自由~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+历史故事，非房产内容，适合做本地文化软性内容</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721730020980343357/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -633,6 +946,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://snedunews.com/xsc/21983.html" target="_blank" rel="noopener">西安多所学校发布2027年招生入学预警</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">陕西教育传媒网</span><span class="date">2026-12-04</span></div>
 <p class="sum">经开二中、经开五中、经开三中等发布预警，后期购房落户子女或统筹分流</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安多校2027预警！房户一致也可能被统筹分流~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+学位预警+落户红线，家长强关注，敏感需准确引用</div>
+</div>
 <a class="link" href="https://snedunews.com/xsc/21983.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -640,6 +957,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xincheng.gov.cn/zwgk/zdxxgk/czxx/zxzj/2133835053193568257.html" target="_blank" rel="noopener">北张家园小区房屋维修资金使用公示（应急）</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">新城区人民政府</span><span class="date">2026-12-21</span></div>
 <p class="sum">1号楼屋面漏水，申请应急动用维修资金34.92万元，涉及478户</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>北张家园应急动用维修资金34.92万！屋面漏水~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+维修资金+数字，业主权益向，本地实用</div>
+</div>
 <a class="link" href="https://www.xincheng.gov.cn/zwgk/zdxxgk/czxx/zxzj/2133835053193568257.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -647,6 +968,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.hongheiku.com/shijirenkou/1329.html" target="_blank" rel="noopener">西安市人口数据（2025年末常住1323.63万）</a></h3>
 <div class="meta"><span class="tag">🔥 借势热点</span><span class="plat">红黑人口库</span><span class="date">2026-12-08</span></div>
 <p class="sum">2026年初常住1323.63万，较上年增6.87万，北方城市增量第三</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安常住人口1323.63万！北方城市增量第三~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+人口数据+数字锚点，城市发展向，人口是购房基本盘</div>
+</div>
 <a class="link" href="https://www.hongheiku.com/shijirenkou/1329.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -654,6 +979,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721871414994666026/" target="_blank" rel="noopener">西安中考择校指南:省示范和市特色高中对比，一张图看懂怎么选!</a> <span class="ai">⚠️AI号</span></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-22 07:15</span></div>
 <p class="sum">就是在西安中考录取的时候,省级示范和市级特色示范,其实都是在第一批次进行录取的。 哦,不存在说省示范就优先,也不存在说市特色示范的分数就低。 对...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>中考择校一张图！省示范VS市特色，怎么选不踩坑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+择校指南+家长视角，刚需收藏向</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721871414994666026/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -661,6 +990,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261221A05KML00" target="_blank" rel="noopener">12月LPR保持不变：1年期3.0%，5年期以上3.5%</a></h3>
 <div class="meta"><span class="tag">📜 楼市政策</span><span class="plat">腾讯新闻</span><span class="date">2026-12-21</span></div>
 <p class="sum">2026年最后一次LPR报价出炉，两期限均连续19个月不变，房贷定价基准继续低位</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>12月LPR按兵不动！房贷基准3.5%，19个月没变~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>楼市政策+LPR+数字锚点，购房者关注基准，需客观陈述</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261221A05KML00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -668,6 +1001,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721900267372921370/" target="_blank" rel="noopener">西安暖气费差三倍，室温却差不多?真相藏在墙缝里</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">今日头条</span><span class="date">12-22 09:15</span></div>
 <p class="sum">100平米的房子,按西安现行规定,报停供暖得交30%的基本热费——不是服务费,是“热损耗补偿费”。 热这东西,你关了阀门,它不认门牌号。 楼上热了,热量...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>暖气费差三倍室温却一样？真相藏在墙缝里~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+暖气费+悬念+业主视角，冬季强痛点，易引发讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721900267372921370/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -675,6 +1012,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://zhengqi.xiancity.cn/system/2026/12/18/031281581.shtml" target="_blank" rel="noopener">筑牢民生用气安全防线</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">西安网</span><span class="date">2026-12-18</span></div>
 <p class="sum">西安华润燃气完成小寨门站无人值守升级投运，开通24小时抢修热线保冬供</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安华润燃气完成门站升级！24小时抢修保冬供~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+燃气+民生，实用信息，背景向</div>
+</div>
 <a class="link" href="https://zhengqi.xiancity.cn/system/2026/12/18/031281581.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -682,6 +1023,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xian.qinfeng.gov.cn/info/1020/46747.htm" target="_blank" rel="noopener">全市首个再生水厂集中供热示范项目投产</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">西安市纪委网站</span><span class="date">2026-12-18</span></div>
 <p class="sum">再生水厂集中供热保障270万㎡、缓解天然气保供压力</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>再生水厂也能供暖！西安270万㎡用上绿色热源~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+供暖+数字锚点，民生新事物，正面叙事</div>
+</div>
 <a class="link" href="https://xian.qinfeng.gov.cn/info/1020/46747.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -689,6 +1034,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/20/content_7588474.htm" target="_blank" rel="noopener">小板凳围坐院落里 物业开门晒账听民声</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">西安新闻网</span><span class="date">2026-12-20</span></div>
 <p class="sum">青年路街道推物业双晒与板凳议事会，形成晾晒-评议-办理-反馈闭环</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>物业开门晒账！西安这个小区业主告赢物业的范本~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+物业+业主视角，维权话题，易引发共鸣</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/20/content_7588474.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -696,6 +1045,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.xa.bendibao.com/news/62907.shtm" target="_blank" rel="noopener">2026-2027西安限行最新消息</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">西安本地宝</span><span class="date">2026-12持续更新</span></div>
 <p class="sum">2026.11.9-2027.11.5工作日7:00-20:00尾号限行及12月每日限行尾号</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安限行新规！工作日7-20点尾号限行，别违章~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+限行+本地刚需，实用信息，时效性强</div>
+</div>
 <a class="link" href="https://m.xa.bendibao.com/news/62907.shtm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -703,6 +1056,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261202A04SDY00" target="_blank" rel="noopener">西咸新区一次推出8宗637亩建设用地</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">腾讯新闻</span><span class="date">2026-11-30</span></div>
 <p class="sum">8宗637亩12/21起挂牌，住宅620亩，沣东/秦汉低密地块主打</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西咸推出8宗637亩地！住宅620亩，沣东秦汉低密~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+土拍+数字锚点，楼市源头，影响板块预期</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261202A04SDY00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -710,6 +1067,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xa.gov.cn/gk/zdjsxm/pzfw/2130928149720018945.html" target="_blank" rel="noopener">新城区ZC-XC-09-16-01地块实施详细规划公示</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">西安市政府</span><span class="date">2026-12-10</span></div>
 <p class="sum">幸福南路以东规划28.388亩二类城镇住宅用地，容积率1.2-3.66、限高100米</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>新城幸福南路规划28亩住宅地！容积率1.2-3.66~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+地块公示+数字锚点，本地规划向，影响有限</div>
+</div>
 <a class="link" href="https://www.xa.gov.cn/gk/zdjsxm/pzfw/2130928149720018945.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -717,6 +1078,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.ishaanxi.com/c/2026/1213/3864473.shtml" target="_blank" rel="noopener">西安住房公积金提取最新提醒</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">陕西网</span><span class="date">2026-12-13</span></div>
 <p class="sum">无房职工租房签约提取线上开通、按月到账，上限2000元，多子女青年上浮至2400元</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>公积金按月到账最高2000元！无房职工租房可提~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+数字锚点+租房提取，青年刚需，实用性强</div>
+</div>
 <a class="link" href="https://www.ishaanxi.com/c/2026/1213/3864473.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -724,6 +1089,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721737545465266698/" target="_blank" rel="noopener">全国战友注意!西安公交地铁免费政策来了，附乘车码领取步骤</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 22:15</span></div>
 <p class="sum">消息,不管你是哪里的老兵,只要手里有正规优待证,到西安就能享受公交地铁免费优待,“三属” 同样包含在内。政策现在已经开始试运行,到12 月 31 日试行...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>退役军人免费坐西安公交地铁！附乘车码领取步骤~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+优待+操作指南，拥军正向，实用信息</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721737545465266698/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -731,6 +1100,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.hsw.cn/system/2026/1221/1982864.shtml" target="_blank" rel="noopener">西安发布重污染天气橙色预警 22日8时起执行Ⅱ级响应</a></h3>
 <div class="meta"><span class="tag">🔥 借势热点</span><span class="plat">华商网</span><span class="date">2026-12-21</span></div>
 <p class="sum">12月22日8时起Ⅱ级响应，二类管控区禁国Ⅴ及以下柴油货车、工地停室外作业</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>重污染橙色预警！西安22日8时起Ⅱ级响应，工地停工~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+民生预警，需客观转述管控要求</div>
+</div>
 <a class="link" href="https://news.hsw.cn/system/2026/1221/1982864.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -738,13 +1111,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721711770259161609/" target="_blank" rel="noopener">西安地铁四期规划中，这5条线路的命运如何?7号线呼声最高，部分线路“面临缩水”?最新梳理来了</a> <span class="ai">⚠️AI号</span></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 21:15</span></div>
 <p class="sum">西安地铁的第四期规划。 因为政策收紧和审批的影响,这个规划里面有一些线路,可能会面临规模的调整,甚至有一些线路会被重新评估,包括哪些线路会被优先...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安地铁四期5条线命运！7号线呼声最高，有的要缩水~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+四期规划+悬念，沿线业主强关注，需以官方为准</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721711770259161609/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></div></div>
-<div class="page" id="p60551"><div class="page-hd"><h2>今日头条 <small>39条</small></h2><p>平台：今日头条 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>4条</small></h3><article class="card lv-b">
+<div class="page" id="p62509"><div class="page-hd"><h2>今日头条 <small>39条</small></h2><p>平台：今日头条 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>4条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>77</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://www.toutiao.com/article/7721761748113441322/" target="_blank" rel="noopener">西安学区图谱·经开区学区图，来看城北谁是王牌</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-22 00:15 · 1评</span></div>
 <p class="sum">这期把西安经开区2026 年的学区表拆成了 9 张图。 西安学区图谱 · 浐灞学区与房价,9张图对照看 西安学区图谱·曲江篇 西安学区图谱·港务区篇 西安...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>城北谁是王牌？西安经开区学区图，家长速查~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育（流量基本盘）+家长视角+实用图谱，转发收藏率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721761748113441322/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -752,6 +1133,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721446475716133404/" target="_blank" rel="noopener">别再乱择校了!西安真正能冲高考的综合高中都在这了</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-21 01:56</span></div>
 <p class="sum">特意给大家筛出西安5所主打高考升学、办学口碑实打实的优质综合高中,按需选不踩坑: 第一名,西安大唐综合高中 ✅ 纯文化课冲高分,与西安高新唐南中学...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>别乱择校！西安这5所高中真能冲高考，按需选不踩坑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育（流量基本盘）+数字锚点+择校避坑，家长刚需，收藏率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721446475716133404/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -759,6 +1144,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721648441192989247/" target="_blank" rel="noopener">陕西:西安两所学校办学许可证废止，已无实际办学行为</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-21 17:15</span></div>
 <p class="sum">12月18日,西安市教育局网站发布两所民办学校办学许可证废止的公告。西安市教育局关于西安同仁蒙正学校民办学校办学许可证废止的公告西安同仁蒙正学校...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安2所学校办学许可证废止！家长速查别踩坑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+学校关停+家长视角，敏感信息需客观引用教育局公告</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721648441192989247/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -766,6 +1155,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721871414994666026/" target="_blank" rel="noopener">西安中考择校指南:省示范和市特色高中对比，一张图看懂怎么选!</a> <span class="ai">⚠️AI号</span></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">今日头条</span><span class="date">12-22 07:15</span></div>
 <p class="sum">就是在西安中考录取的时候,省级示范和市级特色示范,其实都是在第一批次进行录取的。 哦,不存在说省示范就优先,也不存在说市特色示范的分数就低。 对...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>中考择校一张图！省示范VS市特色，怎么选不踩坑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+择校指南+家长视角，刚需收藏向</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721871414994666026/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>💰 钱政策 <small>24条</small></h3><article class="card lv-a">
@@ -773,6 +1166,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721915378665832975/" target="_blank" rel="noopener">明年养老金提多少、怎么提、向谁倾斜?专家这样建议</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 09:15 · 96评</span></div>
 <p class="sum">明年提高养老金的信号已经相当明确。2026年中央经济工作会议在顶层部署中提出“适当提高城乡居民基础养老金和退休人员基本养老金”。财政部随后召开...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>定了！明年养老金这样涨，西安退休能多领多少~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金=钱政策强相关，影响面极大；&#x27;怎么提/向谁倾斜&#x27;切中退休人群核心关切</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721915378665832975/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-a">
@@ -780,6 +1177,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721607914598744616/" target="_blank" rel="noopener">财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障受灾群众安全温暖过冬</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 13:15 · 2评</span></div>
 <p class="sum">为加强受灾群众基本生活保障,确保受灾群众安全温暖过冬,财政部、应急管理部积极组织开展全国受灾群众冬春救助工作,近日,下达36.6亿元中央冬春临时生...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>36.6亿！中央冬春救助资金下达，陕西这些人有份~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>数字锚点36.6亿+财政部官方源，民生救助话题热度高，但需如实转述不渲染</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721607914598744616/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -787,6 +1188,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721777531174584860/" target="_blank" rel="noopener">2026年12月山东退休，工龄42年，账户15万，能领多高养老金待遇?</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 00:15</span></div>
 <p class="sum">近年来,随着社平工资增速的趋缓,养老金待遇也越来越稳定。 养老金高低的决定因素,工龄是最重要的一环。 工龄越长,养老金待遇会越高。 今天有一位山东...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>工龄42年账户15万，退休能领多少？算完沉默了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金算法类高关注，数字锚点密集，但要标注&#x27;山东案例&#x27;避免误导西安读者</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721777531174584860/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -794,6 +1199,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721920869068587558/" target="_blank" rel="noopener">2027年度个税专项附加扣除信息确认即将在月底截止!一图了解如何操作</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">2027年度个税专项附加扣除信息确认即将在月底截止! 一图了解如何操作</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>12月31日截止！个税这笔不确认，明年工资少几百~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+紧迫感（截止）+切身利益，操作类刚需内容，转发率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721920869068587558/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -801,6 +1210,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721925023757353526/" target="_blank" rel="noopener">个税确认12月31日截止!家有老人孩子的，这3处别填错</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">孩子已经满3岁了,但因为出生月份或者家庭安排,还没有正式进入幼儿园,中间这几个月还能不能享受个税扣除? 答案是可以。 根据税务部门的解答,孩子满3周...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税确认最后几天！家有老人孩子的，这3处别填错~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+数字（3处）+避坑视角，切中家庭痛点，实用性强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721925023757353526/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -808,6 +1221,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721935917350388259/" target="_blank" rel="noopener">2027 养老金双涨定了!医保个人账户却不跟着涨，退休老人看懂利弊</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">最近大家都在关注民生利好:中央已经明确,2027 年适当提高退休人员基本养老金、城乡居民基础养老金,也就是大家说的养老金 “双涨”,同时政策方向明确...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>养老金双涨定了！医保却不跟着涨，退休老人看清利弊~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金+反差（双涨vs医保不涨）+退休视角，冲突感强，易引发讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721935917350388259/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -815,6 +1232,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721567062820225574/" target="_blank" rel="noopener">个税大涨22.3%，普通人税变重了吗?</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 09:44</span></div>
 <p class="sum">官方数据也显示,个税高度集中在头部人群:年收入前1%的人贡献五成以上,前10%贡献约九成;12万元以下群体扣完减除费用、社保和专项附加扣除后,大多不用...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税大涨22.3%！普通人税变重了吗？官方数据说话~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+数字锚点+悬念，个税集中度话题敏感，需客观引用官方数据</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721567062820225574/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -822,6 +1243,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721573047282450985/" target="_blank" rel="noopener">个税确认12月31日截止，不点工资会少吗</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">每年12月都有人栽在这件小事上:个税专项附加扣除没确认,明年1月工资到手少了一截,还以为是单位算错了。 2027年度专项附加扣除信息确认,12月1日到12月..</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税不确认，明年1月工资少一截！很多人栽在这~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+切身利益+避坑，操作刚需，紧迫感强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721573047282450985/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -829,6 +1254,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721930526046650915/" target="_blank" rel="noopener">涨养老金 稳房地产 明年经济的确定性!</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 10:15 · 2评</span></div>
 <p class="sum">按照中央经济工作会议的精神,明年还要进一步提高城乡居民的基础养老金水平,从中央和地方财政都要进一步加大对于城乡居民基础养老金的投入力度。 退休...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>涨养老金、稳房地产！明年的确定性都在这了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策组合拳+官方定调，养老金与房产双重相关，宏观向但落点清晰</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721930526046650915/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -836,6 +1265,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721577100095816219/" target="_blank" rel="noopener">明年，国家将提高养老金</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 10:23 · 5评</span></div>
 <p class="sum">中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示,2027年,国家将适当提高城乡居民基础养老金和退休人员基本养老金,并向待遇较低的群体...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>明年国家要给养老金&#x27;提档&#x27;！西安退休的注意了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金强相关+官方表态，影响面广，需以官方口径为准</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721577100095816219/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -843,6 +1276,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721585107278103080/" target="_blank" rel="noopener">个税扣除信息确认热点问答之一:子女教育篇</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">2027年度个税专项附加扣除信息确认正在进行我们梳理了子女教育专项附加扣除热点问答希望对您有所帮助1.子女的范围包括哪些?答:子女包括婚生子女、非...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税子女教育扣除怎么填？一篇讲清，别少领钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+操作指南+家庭视角，刚需实用内容</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721585107278103080/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -850,6 +1287,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721659932554084883/" target="_blank" rel="noopener">明年国家将适当提高城乡居民基础养老金和退休人员基本养老金</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 16:15 · 2评</span></div>
 <p class="sum">中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示,2027年,国家将适当提高城乡居民基础养老金和退休人员基本养老金,并向待遇较低的群体...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>养老金两类都要涨！中央财办定调，向低待遇倾斜~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金强相关+官方权威源，定调类信息，需准确转述</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721659932554084883/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -857,6 +1298,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721586099692388898/" target="_blank" rel="noopener">个税扣除信息确认热点问答之二:继续教育篇</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 17:15</span></div>
 <p class="sum">答:根据《个人所得税专项附加扣除暂行办法》,纳税人接受学历继续教育,可以按照每月400元的标准扣除,全年共计4800元;在同年又取得技能人员职业资格证...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>继续教育也能抵个税！每月400元，很多人不知道~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+数字锚点+信息差，实操类内容，针对性人群强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721586099692388898/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -864,6 +1309,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721666102018851382/" target="_blank" rel="noopener">西安住房公积金管理中心最新通告</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 18:15</span></div>
 <p class="sum">12月21日西安住房公积金管理中心发布关于住房公积金年度会计决算停业的通告详情如下↓↓↓来源:西安住房公积金管理中心 责编:赵曦</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安公积金中心通告！年度决算停业，办理别跑空~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+本地官方+办事避坑，影响办理人群，需说明停业时段</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721666102018851382/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -871,6 +1320,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721908693792506419/" target="_blank" rel="noopener">年末关键节点!个人养老金，上新</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 08:15</span></div>
 <p class="sum">与此同时,多家公募集中增设个人养老金Y份额,以二级债基为代表的“固收+”产品持续上新,个人养老金基金供给不断扩容、走向提质,进一步完善养老第三支...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个人养老金上新！年末这个节点，存钱还是省钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>养老金+理财+年末节点，钱政策延伸，需客观不诱导</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721908693792506419/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -878,6 +1331,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721910161232642601/" target="_blank" rel="noopener">新闻1+1丨涨养老金 稳房地产 明年经济的确定性!</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 09:15 · 3评</span></div>
 <p class="sum">明年国家将适当提高养老金,向待遇较低群体倾斜;多措并举扩需求,打通住房卖旧买新通道。 基础养老金与基本养老金有何区别? 中国社会保障学会副会长 浙...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>涨养老金、稳房地产！明年的确定性都在这了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策组合拳+官方定调，养老金与房产双重相关，宏观向但落点清晰</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721910161232642601/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -885,6 +1342,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721607812626891290/" target="_blank" rel="noopener">买房、卖房、租房涉税详解!契税、增值税、房产税、个税一次讲透</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 14:15</span></div>
 <p class="sum">租房有没有隐形税费? 个税汇算该怎么扣? 今天从买房、卖房、租房三个场景,把个人住房涉及的契税、增值税、房产税、个人所得税全部梳理清楚,看完再也...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>买房卖房租房涉税一次讲透！契税增值税个税都在这~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+购房税费+全景指南，购房者刚需，收藏率高</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721607812626891290/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -892,6 +1353,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721647365450433060/" target="_blank" rel="noopener">西安住房公积金管理中心通告</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 16:15 · 2评</span></div>
 <p class="sum">12月21日西安住房公积金管理中心发布关于住房公积金年度会计决算停业的通告详情如下↓↓↓来源 | 西安住房公积金管理中心</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安公积金中心通告！年度决算停业，办理别跑空~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+本地官方+办事避坑，与上一条重复，成稿择一</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721647365450433060/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -899,6 +1364,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721668964757127709/" target="_blank" rel="noopener">个税怎么交?跟你说明白</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 18:15</span></div>
 <p class="sum">一、个税怎么算(工资为例) 公式(按月预扣): - 应纳税所得额 = 工资 − 5000(起征点) − 三险一金 − 专项附加扣除(子女教育、房贷/房租、赡养老</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>个税怎么算？一篇讲明白，工资到手不再迷糊~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+操作科普，实用性强，适合做基础知识稿</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721668964757127709/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -906,6 +1375,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721681177115787795/" target="_blank" rel="noopener">【关注】避开申报误区!房产税和城镇土地使用税实务答疑</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 19:15</span></div>
 <p class="sum">申税小微,我们公司既有自有厂房、地下车库,也有对外出租、无租使用房产土地的情形,能帮我梳理一下房土两税申报的提示提醒吗? 收到! 今天,我们就来梳...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>房产税这些申报误区别踩！很多人白交钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+房产税+避坑，企业主/房东关注，需客观引用税务口径</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721681177115787795/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -913,6 +1386,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721553197835305481/" target="_blank" rel="noopener">新增603项医疗服务价格项目 陕西多举措推动医保政策落地见效</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 08:50</span></div>
 <p class="sum">12月20日,在西安市新城区老百姓大药房集采药品销售专区,市民在选购药品。 本报记者 李旭佳摄本报记者 陈嘉 李旭佳12月9日晚上,榆林零下十几摄氏度。...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>陕西新增603项医疗服务价格项目！医保这样变~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+医保+数字锚点，民生关注，需客观引用官方</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721553197835305481/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -920,6 +1397,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721579672119345683/" target="_blank" rel="noopener">刚刚 最新房贷利率发布!西安楼市</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 12:15 · 2评</span></div>
 <p class="sum">刚刚,LPR正式落地,本月依旧按兵不动,大家期盼的房贷降息,又一次落空。 而... 目前,西安商业贷款利率为3.15%,即LPR-35BP,公积金贷款首套2.6</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>LPR又没降！西安房贷利率3.15%，有人2.15%~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房贷利率+反差+业主视角，购房者强关注，需核实数据</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721579672119345683/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -927,6 +1408,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721808275344015923/" target="_blank" rel="noopener">财政部发布2026年1—11月财政收支情况</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-22 02:15 · 4评</span></div>
 <p class="sum">来源:财政部 编辑:牧鱼 《新理财》2027全年纸质杂志开始征订啦! (点击海报可直接在线订购) 交流、合作、投稿、版权,请加微信:cfo920 声明:“新理财</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>财政部数据出炉！1-11月收支情况，钱都花哪了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+财政部权威源，宏观财政向，需客观转述</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721808275344015923/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -934,6 +1419,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721710179225436687/" target="_blank" rel="noopener">LPR19个月纹丝不动!西安房贷利率3.15%，有人却能拿到2.15%?</a> <span class="ai">⚠️AI号</span></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">今日头条</span><span class="date">12-21 21:15</span></div>
 <p class="sum">然后呢还有西安啊,首套房的商业贷款,有了这个财政贴息之后。 实际的房贷利率,也下降了不少。 没错没错,这个政策变化其实对很多想要买房的人来说还是...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>LPR19个月没动！西安房贷3.15%，有人拿到2.15%~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房贷利率+数字锚点+反差，购房者强关注，注意核实</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721710179225436687/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🏠 房价成交 <small>1条</small></h3><article class="card lv-b">
@@ -941,6 +1430,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721693995499307571/" target="_blank" rel="noopener">年底在西安买房，越着急越容易错!</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">今日头条</span><span class="date">12-21 20:15</span></div>
 <p class="sum">各区域买房又要如何选择?今天就一起来看看。面积·价格一年来到底变了多少从月初至今,西安共计有近20盘次取证并开启销售,其中长安的春知海棠和曲江的...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>年底在西安买房，越急越容易踩坑！区域怎么选看这~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交+买房避坑+业主视角，决策类内容，实用性强</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721693995499307571/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🏙️ 规划区划 <small>2条</small></h3><article class="card lv-b">
@@ -948,6 +1441,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721702781815439882/" target="_blank" rel="noopener">西安和长沙，GDP差1835亿，但真正拉开差距的，是普通人兜里的钱</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">今日头条</span><span class="date">12-21 19:15 · 12评</span></div>
 <p class="sum">2025年,长沙GDP 15737.82亿元,西安13902.67亿元,长沙领先1835亿元。 如果只看这一个数字,答案似乎很干脆。 但“综合实力”从来不是GD</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安VS长沙差1835亿！真正拉开差距的，是兜里的钱~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市对比+数字锚点+切入居民收入，冲突感+本地认同，易引发讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721702781815439882/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -955,6 +1452,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721592629225472539/" target="_blank" rel="noopener">外贸20强城市名单出炉:西安跑出124%的加速度，内陆正在改写版图</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">很多人下意识觉得,外贸大户永远扎堆在沿海,中西部只能靠边站。可2026年1至11月进出口前二十城市榜单一出,不少人的认知被直接刷新:西安以9903.3亿元、..</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>增速124%全国第一！西安外贸跑出加速度，内陆改写版图~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+数字锚点+排名，本地自豪感，用户新增话题类型</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721592629225472539/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🚇 地铁交通 <small>7条</small></h3><article class="card lv-b">
@@ -962,6 +1463,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721746807256072738/" target="_blank" rel="noopener">机场在自家地界、地铁通进老城，紧挨西安的咸阳是沾光还是吃亏</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-22 10:15</span></div>
 <p class="sum">对不少住在这里的上班族来说,早晨的节奏从地铁站开始。 2023年9月21日,西安地铁1号线三期开通初期运营,全长10.61公里、设7座车站,从沣河森林公园下穿.</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>机场在门口地铁通老城！紧挨西安的咸阳是沾光还是吃亏~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+同城化+悬念，冲突感强，易引发区域讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721746807256072738/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -969,6 +1474,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721583208512406079/" target="_blank" rel="noopener">西安城市环线临潼经高陵至机场段，即将开工建设!</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 12:15</span></div>
 <p class="sum">西安城市环线临潼经高陵至机场段将于2027年开工建设↓↓↓记者从陕西交控集团了解到,西安城市环线临潼经高陵至机场段高速公路将于明年开工建设。西安...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安城市环线要通机场！临潼经高陵段2027开工~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+环线+机场，区域交通利好，沿线板块关注</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721583208512406079/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -976,6 +1485,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721759495986151962/" target="_blank" rel="noopener">西安公交地铁两项优待，周边县域老乡多留意</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-22 00:15</span></div>
 <p class="sum">最近西安公交和地铁更新了优待政策,住在西安周边县里的朋友,确实能享受到实实在在的便利。今天跟大家好好聊聊这两件事。先说退役军人这块。手里有退...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安公交地铁两项优待！周边县域老乡别错过~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+优待政策+县域视角，实用信息</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721759495986151962/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -983,6 +1496,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721612623409644075/" target="_blank" rel="noopener">西安修地铁总挖出古墓?官方辟谣过多次，真实流程反过来</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 14:15</span></div>
 <p class="sum">网上隔一阵就传一次,说西安哪条地铁施工又挖出古墓,文物局进驻,工期要拖。 这事人民日报客户端和央视都专门辟过谣,真实的流程跟传的正好反过来:不是...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安地铁挖出古墓？官方辟谣多次，真实流程是这样~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+辟谣+悬念，话题性强，需以官方口径为准</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721612623409644075/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -990,6 +1507,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721730020980343357/" target="_blank" rel="noopener">西安机场一别，张学良失去54年自由，看懂才知他的无奈</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 22:15</span></div>
 <p class="sum">1936年12月25日下午,西安机场螺旋桨已经转起,一架运输机即将升空。 张学良独自踏上舷梯,周恩来骑车赶往跑道,喊声被风卷碎,机上的人没有回头。 这一走...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安机场一别，张学良失去54年自由~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+历史故事，非房产内容，适合做本地文化软性内容</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721730020980343357/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -997,6 +1518,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721737545465266698/" target="_blank" rel="noopener">全国战友注意!西安公交地铁免费政策来了，附乘车码领取步骤</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 22:15</span></div>
 <p class="sum">消息,不管你是哪里的老兵,只要手里有正规优待证,到西安就能享受公交地铁免费优待,“三属” 同样包含在内。政策现在已经开始试运行,到12 月 31 日试行...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>退役军人免费坐西安公交地铁！附乘车码领取步骤~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+优待+操作指南，拥军正向，实用信息</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721737545465266698/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-d">
@@ -1004,6 +1529,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721711770259161609/" target="_blank" rel="noopener">西安地铁四期规划中，这5条线路的命运如何?7号线呼声最高，部分线路“面临缩水”?最新梳理来了</a> <span class="ai">⚠️AI号</span></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">今日头条</span><span class="date">12-21 21:15</span></div>
 <p class="sum">西安地铁的第四期规划。 因为政策收紧和审批的影响,这个规划里面有一些线路,可能会面临规模的调整,甚至有一些线路会被重新评估,包括哪些线路会被优先...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安地铁四期5条线命运！7号线呼声最高，有的要缩水~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+四期规划+悬念，沿线业主强关注，需以官方为准</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721711770259161609/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
@@ -1011,13 +1540,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.toutiao.com/article/7721900267372921370/" target="_blank" rel="noopener">西安暖气费差三倍，室温却差不多?真相藏在墙缝里</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">今日头条</span><span class="date">12-22 09:15</span></div>
 <p class="sum">100平米的房子,按西安现行规定,报停供暖得交30%的基本热费——不是服务费,是“热损耗补偿费”。 热这东西,你关了阀门,它不认门牌号。 楼上热了,热量...</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>暖气费差三倍室温却一样？真相藏在墙缝里~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+暖气费+悬念+业主视角，冬季强痛点，易引发讨论</div>
+</div>
 <a class="link" href="https://www.toutiao.com/article/7721900267372921370/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p18291"><div class="page-hd"><h2>西安新闻网 <small>4条</small></h2><p>平台：西安新闻网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>3条</small></h3><article class="card lv-a">
+<div class="page" id="p55933"><div class="page-hd"><h2>西安新闻网 <small>4条</small></h2><p>平台：西安新闻网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>3条</small></h3><article class="card lv-a">
 <div class="card-top"><span class="score">★★★★☆ <b>86</b></span><span class="lv lv-a">强烈推荐</span></div>
 <h3><a href="https://www.xiancn.com/content/2026-12/22/content_7589287.htm" target="_blank" rel="noopener">陕西107个县(市、区)2025年GDP排名发布</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安新闻网</span><span class="date">2026-12-22</span></div>
 <p class="sum">雁塔区等7县区GDP超千亿，西安都市圈经济总量1.75万亿占全省47.8%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>陕西107县区GDP排名出炉！西安这几个区赢麻了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>榜单排名自带话题性+本地归属感，雁塔等7县区破千亿，可延伸到板块价值叙事</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/22/content_7589287.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -1025,6 +1562,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/20/content_7588472.htm" target="_blank" rel="noopener">万亿之后看厚度——2026西安经济新动能观察</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安新闻网</span><span class="date">2026-12-20</span></div>
 <p class="sum">1-10月西安规上智能手机产量增26.3%、集成电路增37.2%、锂电池增58.0%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>GDP破万亿后看什么？西安这些产业增速藏不住了~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+产业观察，智能手机/集成电路/锂电池增速亮眼，适合做发展叙事</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/20/content_7588472.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -1032,6 +1573,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/17/content_7586340.htm" target="_blank" rel="noopener">在经济转型中筑牢发展根基</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安新闻网</span><span class="date">2026-12-17</span></div>
 <p class="sum">前三季度西安GDP 9946.15亿元增2.1%，住房供需与产业就业支撑需协同</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安GDP 9946亿增2.1%！增速放缓背后藏着什么~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+数字锚点，宏观产业观察，适合做发展叙事</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/17/content_7586340.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
@@ -1039,13 +1584,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xiancn.com/content/2026-12/20/content_7588474.htm" target="_blank" rel="noopener">小板凳围坐院落里 物业开门晒账听民声</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">西安新闻网</span><span class="date">2026-12-20</span></div>
 <p class="sum">青年路街道推物业双晒与板凳议事会，形成晾晒-评议-办理-反馈闭环</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>物业开门晒账！西安这个小区业主告赢物业的范本~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+物业+业主视角，维权话题，易引发共鸣</div>
+</div>
 <a class="link" href="https://www.xiancn.com/content/2026-12/20/content_7588474.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p81581"><div class="page-hd"><h2>腾讯新闻 <small>4条</small></h2><p>平台：腾讯新闻 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p18213"><div class="page-hd"><h2>腾讯新闻 <small>4条</small></h2><p>平台：腾讯新闻 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>67</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://news.qq.com/rain/a/20261220A083NJ00" target="_blank" rel="noopener">西安以真金白银持续激活城市消费活力</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">腾讯新闻</span><span class="date">2026-12-20</span></div>
 <p class="sum">以旧换新补贴+消费券联动，雁塔投放千万元级消费券，宜家客流同比涨110%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>雁塔投放千万消费券！以旧换新补贴，西安人速领~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+补贴发钱+数字锚点，家庭消费关注，实用性强</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261220A083NJ00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🏠 房价成交 <small>1条</small></h3><article class="card lv-b">
@@ -1053,6 +1606,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261218A0GV7R00" target="_blank" rel="noopener">5盘上新，115㎡竟做五室？</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">腾讯新闻</span><span class="date">2026-12-18</span></div>
 <p class="sum">西安5盘746套取证，均价1.46-1.89万/㎡，含龙腾铂悦学府、德通映锦庭等四代宅</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>115㎡做五室！西安5盘上新，得房率卷到没朋友~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>四代宅+得房率+数字锚点，产品内卷话题，改善客群关注度高</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261218A0GV7R00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-d">
@@ -1060,6 +1617,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261202A04SDY00" target="_blank" rel="noopener">西咸新区一次推出8宗637亩建设用地</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">腾讯新闻</span><span class="date">2026-11-30</span></div>
 <p class="sum">8宗637亩12/21起挂牌，住宅620亩，沣东/秦汉低密地块主打</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西咸推出8宗637亩地！住宅620亩，沣东秦汉低密~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+土拍+数字锚点，楼市源头，影响板块预期</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261202A04SDY00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>📜 楼市政策 <small>1条</small></h3><article class="card lv-d">
@@ -1067,13 +1628,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.qq.com/rain/a/20261221A05KML00" target="_blank" rel="noopener">12月LPR保持不变：1年期3.0%，5年期以上3.5%</a></h3>
 <div class="meta"><span class="tag">📜 楼市政策</span><span class="plat">腾讯新闻</span><span class="date">2026-12-21</span></div>
 <p class="sum">2026年最后一次LPR报价出炉，两期限均连续19个月不变，房贷定价基准继续低位</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>12月LPR按兵不动！房贷基准3.5%，19个月没变~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>楼市政策+LPR+数字锚点，购房者关注基准，需客观陈述</div>
+</div>
 <a class="link" href="https://news.qq.com/rain/a/20261221A05KML00" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p33449"><div class="page-hd"><h2>西安中考网 <small>4条</small></h2><p>平台：西安中考网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>4条</small></h3><article class="card lv-c">
+<div class="page" id="p70695"><div class="page-hd"><h2>西安中考网 <small>4条</small></h2><p>平台：西安中考网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>4条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★★☆ <b>71</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://www.xazgk.com/xsc/21485.html" target="_blank" rel="noopener">陕西18所高中拟入选全省第二批科学教育特色高中建设试点名单公示</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-15</span></div>
 <p class="sum">西工大附中等18所高中拟入选，公示期12-15至12-21，影响高中择校格局</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西工大附中等18所高中入选！陕西科学教育试点公示~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+名校+数字锚点，择校参考，需注明公示期与不确定性</div>
+</div>
 <a class="link" href="https://www.xazgk.com/xsc/21485.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1081,6 +1650,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xazgk.com/xydt" target="_blank" rel="noopener">西安高新一中国际班学子斩获杜克大学等Offer</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-17</span></div>
 <p class="sum">2027届海外申请季，高新一中国际班再添杜克等名校提前录取</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>高新一中国际班斩获杜克Offer！西安教育的另一面~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+名校+校友荣光，话题偏软，适合做教育成果稿</div>
+</div>
 <a class="link" href="https://xazgk.com/xydt" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1088,6 +1661,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xazgk.com/xydt" target="_blank" rel="noopener">西安市第三中学24名教师荣获市区级教学能手称号</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-17</span></div>
 <p class="sum">三中24名教师获市区级教学能手，师资实力释放积极信号</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>三中24名教师获市区级能手！师资信号家长要看懂~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+师资实力，背景向，可结合学区选择做软性内容</div>
+</div>
 <a class="link" href="https://xazgk.com/xydt" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1095,13 +1672,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://xazgk.com/xydt" target="_blank" rel="noopener">灞桥区建设全国中小学科学教育实验区推进会召开</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安中考网</span><span class="date">2026-12-18</span></div>
 <p class="sum">灞桥区推进全国中小学科学教育实验区建设，区域教育资源升级</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>灞桥区建全国科学教育实验区！区域教育资源再升级~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+区域教育升级，背景向，适合做板块教育配套叙事</div>
+</div>
 <a class="link" href="https://xazgk.com/xydt" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p21868"><div class="page-hd"><h2>西安本地宝 <small>3条</small></h2><p>平台：西安本地宝 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>2条</small></h3><article class="card lv-c">
+<div class="page" id="p78899"><div class="page-hd"><h2>西安本地宝 <small>3条</small></h2><p>平台：西安本地宝 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>2条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★★☆ <b>71</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://xa.bendibao.com/edu/2026121/155662.shtm" target="_blank" rel="noopener">西安市第三中学教育集团2027年义务段招生入学预警</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安本地宝</span><span class="date">2026-12-01</span></div>
 <p class="sum">碑林三中学区购房落户持续增长，超计划按落户先后排序、统筹分流</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安三中2027预警！房户一致也可能被统筹，家长注意~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育（流量基本盘）+学位预警+落户红线，家长强关注，敏感需准确</div>
+</div>
 <a class="link" href="https://xa.bendibao.com/edu/2026121/155662.shtm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1109,6 +1694,10 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.xa.bendibao.com/news/155776.shtm" target="_blank" rel="noopener">西安高新区第三初级中学2027年招生入学预警</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">西安本地宝</span><span class="date">2026-12-08</span></div>
 <p class="sum">房户一致适龄儿童数已超可供给学位，预警后购房落户者统筹分流、2027年借址过渡</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>高新三初2027预警！房户一致超学位，购房落户要趁早~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+学位预警+高新名校，家长强关注，需准确引用官方</div>
+</div>
 <a class="link" href="https://m.xa.bendibao.com/news/155776.shtm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-d">
@@ -1116,13 +1705,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.xa.bendibao.com/news/62907.shtm" target="_blank" rel="noopener">2026-2027西安限行最新消息</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">西安本地宝</span><span class="date">2026-12持续更新</span></div>
 <p class="sum">2026.11.9-2027.11.5工作日7:00-20:00尾号限行及12月每日限行尾号</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安限行新规！工作日7-20点尾号限行，别违章~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+限行+本地刚需，实用信息，时效性强</div>
+</div>
 <a class="link" href="https://m.xa.bendibao.com/news/62907.shtm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p78017"><div class="page-hd"><h2>房天下 <small>2条</small></h2><p>平台：房天下 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏠 房价成交 <small>2条</small></h3><article class="card lv-a">
+<div class="page" id="p51156"><div class="page-hd"><h2>房天下 <small>2条</small></h2><p>平台：房天下 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏠 房价成交 <small>2条</small></h3><article class="card lv-a">
 <div class="card-top"><span class="score">★★★★☆ <b>82</b></span><span class="lv lv-a">强烈推荐</span></div>
 <h3><a href="https://m.fang.com/top/esf-xian/TriDetail/d482c15663p1r6" target="_blank" rel="noopener">2026年12月西安二手房降价排行榜</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">房天下</span><span class="date">2026-12</span></div>
 <p class="sum">高新铂悦环比降5.86%居首，恬静园降4.85%、紫薇臻品降2.64%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安二手房降价榜！高新铂悦跌5.86%领跑~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交+价格跳水+具体小区名，业主视角强，天然带讨论度和对号入座感</div>
+</div>
 <a class="link" href="https://m.fang.com/top/esf-xian/TriDetail/d482c15663p1r6" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -1130,13 +1727,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://m.fang.com/news/xian/daogou.html" target="_blank" rel="noopener">12月第2周西安新房价格14377元/平，环比持平</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">房天下</span><span class="date">2026-12-15</span></div>
 <p class="sum">周度新房均价14377元/㎡持平，曲江23395元/㎡、高新20880元/㎡</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安新房14377元/平！曲江2.3万、高新2.08万，你还买得起吗~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交+数字锚点+分区对比，业主/购房者视角，天然带地域比较</div>
+</div>
 <a class="link" href="https://m.fang.com/news/xian/daogou.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p2209"><div class="page-hd"><h2>光明网 <small>2条</small></h2><p>平台：光明网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>1条</small></h3><article class="card lv-a">
+<div class="page" id="p76560"><div class="page-hd"><h2>光明网 <small>2条</small></h2><p>平台：光明网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>1条</small></h3><article class="card lv-a">
 <div class="card-top"><span class="score">★★★★☆ <b>82</b></span><span class="lv lv-a">强烈推荐</span></div>
 <h3><a href="https://news.gmw.cn/2026-12/22/content_39164805.htm" target="_blank" rel="noopener">西迁精神成为立德树人的必修课</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">光明网</span><span class="date">2026-12-22</span></div>
 <p class="sum">光明日报报道西安交大西迁育人实践，近40万毕业生超半数扎根中西部</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>近40万毕业生扎根西部！西安交大西迁，藏着教育的另一种答案~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>光明网官方源+名校背书，话题偏软，适合做教育格局背景稿而非流量主打</div>
+</div>
 <a class="link" href="https://news.gmw.cn/2026-12/22/content_39164805.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
@@ -1144,13 +1749,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://difang.gmw.cn/sn/2026-12/17/content_39158457.htm" target="_blank" rel="noopener">以绿色项目守护西安蓝：地铁5、6号线西工大站一体化改造</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">光明网</span><span class="date">2026-12-17</span></div>
 <p class="sum">西工大站一体化改造用基坑气膜抑尘降噪，计划年底竣工打通地铁与商圈高校连通</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>地铁5、6号线西工大站改造！年底竣工打通商圈高校~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+站点改造+高校，区域交通利好</div>
+</div>
 <a class="link" href="https://difang.gmw.cn/sn/2026-12/17/content_39158457.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p41857"><div class="page-hd"><h2>中国经济网 <small>2条</small></h2><p>平台：中国经济网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>2条</small></h3><article class="card lv-b">
+<div class="page" id="p35360"><div class="page-hd"><h2>中国经济网 <small>2条</small></h2><p>平台：中国经济网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>2条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>78</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://www.ce.cn/xwzx/shgj/gdxw/202612/t20261222_3338017.shtml" target="_blank" rel="noopener">西安：千年传承文脉绵长，古今交融活力澎湃</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">中国经济网</span><span class="date">2026-12-22</span></div>
 <p class="sum">中欧班列年内开行5804列创新高，前三季度进出口7644.1亿增115.5%居副省级首位</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>中欧班列5804列！西安外贸增速115%居副省级首位~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据+数字锚点+排名，本地自豪感，标题需从原文提炼经济亮点</div>
+</div>
 <a class="link" href="https://www.ce.cn/xwzx/shgj/gdxw/202612/t20261222_3338017.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-b">
@@ -1158,13 +1771,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261214_3330140.shtml" target="_blank" rel="noopener">中央财办详解中央经济工作会议精神</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">中国经济网</span><span class="date">2026-12-14</span></div>
 <p class="sum">明确明年适当提高两类养老金并向低待遇群体倾斜，打通住房卖旧买新通道</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>中央财办定调！养老金向低待遇倾斜，住房卖旧买新要打通~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+最高权威源+双主题，宏观定调需准确引用</div>
+</div>
 <a class="link" href="https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261214_3330140.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p49086"><div class="page-hd"><h2>陕西省医疗保障局 <small>2条</small></h2><p>平台：陕西省医疗保障局 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>2条</small></h3><article class="card lv-b">
+<div class="page" id="p347"><div class="page-hd"><h2>陕西省医疗保障局 <small>2条</small></h2><p>平台：陕西省医疗保障局 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>2条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>76</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://ybj.shaanxi.gov.cn/sy/ybyw/gjybdt/202612/t20261221_3740693.html" target="_blank" rel="noopener">医保钱包操作指南：职工医保个账跨省共济</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">陕西省医疗保障局</span><span class="date">2026-12-21</span></div>
 <p class="sum">12月8日起取消个人账户1000元最低余额限制，全部余额可跨省共济给近亲属</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>医保个账能跨省给家人了！1000元余额限制取消~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+医保+操作指南，家庭共济实用 information，转发率高</div>
+</div>
 <a class="link" href="https://ybj.shaanxi.gov.cn/sy/ybyw/gjybdt/202612/t20261221_3740693.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1172,13 +1793,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://ybj.shaanxi.gov.cn/sy/szfxx/202612/t20261221_3740671.html" target="_blank" rel="noopener">陕西多举措推动医保政策落地见效</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">陕西省医疗保障局</span><span class="date">2026-12-21</span></div>
 <p class="sum">新增603项医疗服务价格项目、集采药品累计1551个，居民医保个人缴费稳定400元/年</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>医保个账能跨省共济了！陕西新增603项服务价格~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+医保+数字锚点，家庭共济实用，转发率高</div>
+</div>
 <a class="link" href="https://ybj.shaanxi.gov.cn/sy/szfxx/202612/t20261221_3740671.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p9957"><div class="page-hd"><h2>华商网 <small>2条</small></h2><p>平台：华商网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p35014"><div class="page-hd"><h2>华商网 <small>2条</small></h2><p>平台：华商网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>66</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://news.hsw.cn/system/2026/1221/1982901.shtml" target="_blank" rel="noopener">今天起退役军人免费乘坐西安地铁、公交</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">华商网</span><span class="date">2026-12-21</span></div>
 <p class="sum">西安作为首期开通城市启动试运行，地铁站内持证扫码即可免费乘车</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>退役军人免费坐西安地铁公交！今天起持证扫码~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+优待政策，拥军话题正向，实用信息</div>
+</div>
 <a class="link" href="https://news.hsw.cn/system/2026/1221/1982901.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section>
 <section class="topic-sec"><h3>🔥 借势热点 <small>1条</small></h3><article class="card lv-d">
@@ -1186,13 +1815,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://news.hsw.cn/system/2026/1221/1982864.shtml" target="_blank" rel="noopener">西安发布重污染天气橙色预警 22日8时起执行Ⅱ级响应</a></h3>
 <div class="meta"><span class="tag">🔥 借势热点</span><span class="plat">华商网</span><span class="date">2026-12-21</span></div>
 <p class="sum">12月22日8时起Ⅱ级响应，二类管控区禁国Ⅴ及以下柴油货车、工地停室外作业</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>重污染橙色预警！西安22日8时起Ⅱ级响应，工地停工~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+民生预警，需客观转述管控要求</div>
+</div>
 <a class="link" href="https://news.hsw.cn/system/2026/1221/1982864.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p74973"><div class="page-hd"><h2>新城区人民政府 <small>2条</small></h2><p>平台：新城区人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>2条</small></h3><article class="card lv-c">
+<div class="page" id="p71869"><div class="page-hd"><h2>新城区人民政府 <small>2条</small></h2><p>平台：新城区人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>2条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>63</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://www.xincheng.gov.cn/zwgk/zdxxgk/ggqsydwxxgkml/gr/1.html" target="_blank" rel="noopener">供热信息公开目录（12月22日更新）</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">新城区人民政府</span><span class="date">2026-12-22</span></div>
 <p class="sum">居民供热5.8元/月·㎡、非居民7.5元/月·㎡及缴费方式</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安暖气费5.8元/月·㎡！供热价格缴费方式全公开~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+暖气费+数字锚点，冬季民生刚需，实用性强</div>
+</div>
 <a class="link" href="https://www.xincheng.gov.cn/zwgk/zdxxgk/ggqsydwxxgkml/gr/1.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1200,13 +1837,21 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://www.xincheng.gov.cn/zwgk/zdxxgk/czxx/zxzj/2133835053193568257.html" target="_blank" rel="noopener">北张家园小区房屋维修资金使用公示（应急）</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">新城区人民政府</span><span class="date">2026-12-21</span></div>
 <p class="sum">1号楼屋面漏水，申请应急动用维修资金34.92万元，涉及478户</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>北张家园应急动用维修资金34.92万！屋面漏水~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+维修资金+数字，业主权益向，本地实用</div>
+</div>
 <a class="link" href="https://www.xincheng.gov.cn/zwgk/zdxxgk/czxx/zxzj/2133835053193568257.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p48255"><div class="page-hd"><h2>公共资源交易平台 <small>2条</small></h2><p>平台：公共资源交易平台 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>2条</small></h3><article class="card lv-c">
+<div class="page" id="p37774"><div class="page-hd"><h2>公共资源交易平台 <small>2条</small></h2><p>平台：公共资源交易平台 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>2条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>62</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002001/20261210/ffefd1a5-aa24-462f-9b7b-76fa99b204f0.html" target="_blank" rel="noopener">西安市国有建设用地挂牌出让公告（26号）</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">公共资源交易平台</span><span class="date">2026-12-10</span></div>
 <p class="sum">6宗地挂牌（3经营性+3产业），未央41亩住宅地起始价4.08亿，12月30日起报价</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安挂牌6宗地！未央41亩住宅地起价4.08亿~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+土拍+数字锚点，楼市源头，影响板块预期</div>
+</div>
 <a class="link" href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002001/20261210/ffefd1a5-aa24-462f-9b7b-76fa99b204f0.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article>
 <article class="card lv-c">
@@ -1214,184 +1859,288 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:30px 0}
 <h3><a href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002002/20261217/fda8a412-05b2-4d42-91b4-3910f94273ee.html" target="_blank" rel="noopener">西安市国有建设用地挂牌出让结果公告（17号）</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">公共资源交易平台</span><span class="date">2026-12-16</span></div>
 <p class="sum">5宗产业用地成交，含铂力特4571万、西部卫星4313万等</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安5宗产业地成交！铂力特西部卫星拿地~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+土拍结果+企业名，产业布局向</div>
+</div>
 <a class="link" href="https://sxggzyjy.xa.gov.cn/jydt/001001/001001002/001001002002/20261217/fda8a412-05b2-4d42-91b4-3910f94273ee.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p57649"><div class="page-hd"><h2>幸福里 <small>1条</small></h2><p>平台：幸福里 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏠 房价成交 <small>1条</small></h3><article class="card lv-a">
+<div class="page" id="p5987"><div class="page-hd"><h2>幸福里 <small>1条</small></h2><p>平台：幸福里 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏠 房价成交 <small>1条</small></h3><article class="card lv-a">
 <div class="card-top"><span class="score">★★★★★ <b>94</b></span><span class="lv lv-a">强烈推荐</span></div>
 <h3><a href="https://m.xflapp.com/wind/city/2/xa" target="_blank" rel="noopener">西安12月二手房参考均价9899元/平，环比跌0.6%</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">幸福里</span><span class="date">2026-12-21</span></div>
 <p class="sum">全市二手参考均价9899元/㎡、同比跌7.4%，雁塔12198元/㎡最高</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>跌麻了！西安二手房均价9899元/平，还在跌~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房价成交类（历史访问量最高档）+数字锚点9899元+价格跳水&#x27;跌0.6%&#x27;，命中3个高流量特征，全市跌7.4%正是业主最痛的点</div>
+</div>
 <a class="link" href="https://m.xflapp.com/wind/city/2/xa" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p3750"><div class="page-hd"><h2>西安海关 <small>1条</small></h2><p>平台：西安海关 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p13632"><div class="page-hd"><h2>西安海关 <small>1条</small></h2><p>平台：西安海关 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>80</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="http://xian.customs.gov.cn/" target="_blank" rel="noopener">前11月西安进出口总值突破9000亿元 居副省级第四</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安海关</span><span class="date">2026-12-15</span></div>
 <p class="sum">前11月进出口突破9000亿，同期陕西进出口首破万亿居全国第十</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>增速124%全国第一！西安进出口破9000亿，这座城要起飞~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>城市经济数据（用户新增话题类型）+数字锚点+排名，本地自豪感强，可带动板块价值叙事</div>
+</div>
 <a class="link" href="http://xian.customs.gov.cn/" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p65330"><div class="page-hd"><h2>三秦都市报 <small>1条</small></h2><p>平台：三秦都市报 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p58042"><div class="page-hd"><h2>三秦都市报 <small>1条</small></h2><p>平台：三秦都市报 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>78</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://epaper.sanqin.com/html/202612/22/content_2594208.html" target="_blank" rel="noopener">西安税务云端开讲 为缴费人答疑</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">三秦都市报</span><span class="date">2026-12-22</span></div>
 <p class="sum">社保缴费基数执行新上下限、2027年度居民医保12月25日截止缴费，直播答疑321个问题</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>社保缴费基数变了！居民医保12月25日截止，别错过~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+截止日期+社保医保，实操信息，本地刚需</div>
+</div>
 <a class="link" href="https://epaper.sanqin.com/html/202612/22/content_2594208.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p6225"><div class="page-hd"><h2>央视网 <small>1条</small></h2><p>平台：央视网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p5663"><div class="page-hd"><h2>央视网 <small>1条</small></h2><p>平台：央视网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>76</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://big5.cctv.com/gate/big5/news.cctv.cn/2026/12/21/ARTIqRD1O6ZVUwvregSicEXe261221.shtml" target="_blank" rel="noopener">声音·这场年会信息量大！就业养老生育住房</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">央视网</span><span class="date">2026-12-21</span></div>
 <p class="sum">第18届中国经济年会明确2027年提高养老金向低待遇倾斜、打通住房卖旧买新通道</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>养老金向低待遇倾斜！这场年会透露明年住房信号~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+官方年会+养老金住房双相关，宏观定调需准确提炼</div>
+</div>
 <a class="link" href="https://big5.cctv.com/gate/big5/news.cctv.cn/2026/12/21/ARTIqRD1O6ZVUwvregSicEXe261221.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p655"><div class="page-hd"><h2>厦门市人民政府 <small>1条</small></h2><p>平台：厦门市人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p25801"><div class="page-hd"><h2>厦门市人民政府 <small>1条</small></h2><p>平台：厦门市人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>72</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://www.xm.gov.cn/jdhy/rdhy/202612/t20261202_3028662.htm" target="_blank" rel="noopener">这些信息将影响明年个税扣缴</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">厦门市人民政府</span><span class="date">2026-12-02</span></div>
 <p class="sum">12月1-31日确认2027年度专项附加扣除，含住房贷款利息每月1000元、住房租金分档</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>房贷利息每月扣1000！明年个税这些项别填错~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+房贷相关+数字锚点，购房者切身利益，实用性强</div>
+</div>
 <a class="link" href="https://www.xm.gov.cn/jdhy/rdhy/202612/t20261202_3028662.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p48119"><div class="page-hd"><h2>西安市住建局 <small>1条</small></h2><p>平台：西安市住建局 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p29080"><div class="page-hd"><h2>西安市住建局 <small>1条</small></h2><p>平台：西安市住建局 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>72</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://zjj.xa.gov.cn/zw/zfxxgkml/zwxx/gsgg/qtgsgg/2130112554290237441.html" target="_blank" rel="noopener">西安市卖旧买新购房补贴名单第三批次公示</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安市住建局</span><span class="date">2026-12-07</span></div>
 <p class="sum">292户符合条件，申请补贴525.735万元，公示期12月8-10日</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>卖旧买新补贴名单公示！292户共领525万~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>楼市政策+数字锚点+购房补贴，直接影响买房人，需客观列公示</div>
+</div>
 <a class="link" href="https://zjj.xa.gov.cn/zw/zfxxgkml/zwxx/gsgg/qtgsgg/2130112554290237441.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p60023"><div class="page-hd"><h2>西安市人民政府 <small>1条</small></h2><p>平台：西安市人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p94220"><div class="page-hd"><h2>西安市人民政府 <small>1条</small></h2><p>平台：西安市人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>72</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://www.xa.gov.cn/xw/zwzx/msyw/2131200025555935234.html" target="_blank" rel="noopener">西安城乡居民医保集中缴费12月25日截止</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安市人民政府</span><span class="date">2026-12-10</span></div>
 <p class="sum">12月25日截止，错过补缴设等待期；职工医保参保人可用家庭共济为家人代缴</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>医保缴费12月25日截止！错过要等，家人还能代缴~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+截止日期+医保，本地刚需，紧迫感强</div>
+</div>
 <a class="link" href="https://www.xa.gov.cn/xw/zwzx/msyw/2131200025555935234.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p83047"><div class="page-hd"><h2>三秦网 <small>1条</small></h2><p>平台：三秦网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p30901"><div class="page-hd"><h2>三秦网 <small>1条</small></h2><p>平台：三秦网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>72</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://www.sanqin.com/2026-12/16/content_20229504.html" target="_blank" rel="noopener">西安公积金单位暂存款退回办理要求出炉</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">三秦网</span><span class="date">2026-12-16</span></div>
 <p class="sum">单位申请暂存款退回需提交盖章情况说明，公积金中心五类情形下可直接原路退款</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>公积金暂存款能退了！西安5种情形可原路退回~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+办事指南+数字，实用信息，影响办理人群</div>
+</div>
 <a class="link" href="https://www.sanqin.com/2026-12/16/content_20229504.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p2889"><div class="page-hd"><h2>乐居财经 <small>1条</small></h2><p>平台：乐居财经 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏠 房价成交 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p89557"><div class="page-hd"><h2>乐居财经 <small>1条</small></h2><p>平台：乐居财经 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏠 房价成交 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>72</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://www.lejucaijing.com/news-7539157432024102634.html" target="_blank" rel="noopener">春晓海棠实景示范区12月22日开放 常宁新区四代宅</a></h3>
 <div class="meta"><span class="tag">🏠 房价成交</span><span class="plat">乐居财经</span><span class="date">2026-12-17</span></div>
 <p class="sum">常宁新区100-199㎡第四代住宅，得房率约105%-111%，12月22日开放实景示范区</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>得房率105%-111%！西安常宁新区四代宅实景开放~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>四代宅+得房率数字锚点+实景，改善客群关注，注意软文边界</div>
+</div>
 <a class="link" href="https://www.lejucaijing.com/news-7539157432024102634.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p30870"><div class="page-hd"><h2>西安人社局 <small>1条</small></h2><p>平台：西安人社局 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
+<div class="page" id="p81041"><div class="page-hd"><h2>西安人社局 <small>1条</small></h2><p>平台：西安人社局 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-b">
 <div class="card-top"><span class="score">★★★★☆ <b>72</b></span><span class="lv lv-b">推荐</span></div>
 <h3><a href="https://xahrss.xa.gov.cn/hdjl/wszx/2133748640982761473.html" target="_blank" rel="noopener">咨询西安市产假时长及产假薪资（官方答复）</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">西安人社局</span><span class="date">2026-12-18</span></div>
 <p class="sum">西安产假158天或168天，生育津贴不足本人工资部分由用人单位补足</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安产假158或168天！生育津贴不够，单位要补~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+生育+数字锚点+权益，职场女性关注，实用性强</div>
+</div>
 <a class="link" href="https://xahrss.xa.gov.cn/hdjl/wszx/2133748640982761473.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p51975"><div class="page-hd"><h2>西安经开区官网 <small>1条</small></h2><p>平台：西安经开区官网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p76175"><div class="page-hd"><h2>西安经开区官网 <small>1条</small></h2><p>平台：西安经开区官网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★★☆ <b>70</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://xetdz.xa.gov.cn/xwzx/tpxw/2133744804704563201.html" target="_blank" rel="noopener">13个生产性服务业项目落地经开</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">西安经开区官网</span><span class="date">2026-12-17</span></div>
 <p class="sum">华测检测、七牛云、智算中心等13项目集中签约，涵盖研发设计与算力服务</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>13个项目落地经开！华测七牛云智算中心签约~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+产业项目+数字锚点，产业布局向，可带动板块价值叙事</div>
+</div>
 <a class="link" href="https://xetdz.xa.gov.cn/xwzx/tpxw/2133744804704563201.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p58511"><div class="page-hd"><h2>西安公安交警 <small>1条</small></h2><p>平台：西安公安交警 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p36980"><div class="page-hd"><h2>西安公安交警 <small>1条</small></h2><p>平台：西安公安交警 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>68</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://mp.weixin.qq.com/s?__biz=MzA3MDg2NDkwNw==&amp;mid=2655441811&amp;idx=3&amp;sn=75263dec2da9ff5f923a150c59653baf" target="_blank" rel="noopener">出行早知道｜12月22日（限行、天气）</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">西安公安交警</span><span class="date">2026-12-22</span></div>
 <p class="sum">今日限行尾号2和7（7:00-20:00），24-25日降温吹风、24日前轻中度污染</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>今日限行2和7！22日出行天气全知道~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+限行+天气，本地刚需信息，时效性强</div>
+</div>
 <a class="link" href="https://mp.weixin.qq.com/s?__biz=MzA3MDg2NDkwNw==&amp;mid=2655441811&amp;idx=3&amp;sn=75263dec2da9ff5f923a150c59653baf" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p57052"><div class="page-hd"><h2>新浪财经 <small>1条</small></h2><p>平台：新浪财经 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p81580"><div class="page-hd"><h2>新浪财经 <small>1条</small></h2><p>平台：新浪财经 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>67</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://finance.sina.cn/2026-12-20/detail-inkeurzp8108883.d.html" target="_blank" rel="noopener">2026年育儿补贴申领即将截止</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">新浪财经</span><span class="date">2026-12-20</span></div>
 <p class="sum">育儿补贴12月31日截止、逾期视为放弃，每孩每年3600元，陕西可秦务员App申领</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>育儿补贴12月31日截止！每孩3600元，逾期作废~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>钱政策+生育补贴+截止日期，家庭刚需，紧迫感强</div>
+</div>
 <a class="link" href="https://finance.sina.cn/2026-12-20/detail-inkeurzp8108883.d.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p88399"><div class="page-hd"><h2>吉林省人民政府 <small>1条</small></h2><p>平台：吉林省人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p52657"><div class="page-hd"><h2>吉林省人民政府 <small>1条</small></h2><p>平台：吉林省人民政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>💰 钱政策 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>66</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://xxgk.jl.gov.cn/szf/gkml/202612/t20261221_9767617.html" target="_blank" rel="noopener">吉林省修订房产税实施细则 2027年起实施</a></h3>
 <div class="meta"><span class="tag">💰 钱政策</span><span class="plat">吉林省人民政府</span><span class="date">2026-12-21</span></div>
 <p class="sum">个人所有非营业用房仍免税，按原值减除30%后余值1.2%计征</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>吉林房产税细则2027实施！西安会不会跟？专家解读~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>房产税+外地政策+悬念，话题敏感需客观，勿制造恐慌</div>
+</div>
 <a class="link" href="https://xxgk.jl.gov.cn/szf/gkml/202612/t20261221_9767617.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p64300"><div class="page-hd"><h2>中国政府采购网 <small>1条</small></h2><p>平台：中国政府采购网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p17203"><div class="page-hd"><h2>中国政府采购网 <small>1条</small></h2><p>平台：中国政府采购网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>66</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261221_27916618.htm" target="_blank" rel="noopener">西工大项目东马坊村局部搬迁拆除及垃圾清运工程招标</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">中国政府采购网</span><span class="date">2026-12-21</span></div>
 <p class="sum">长安区高桥街道西工大征地涉及东马坊村局部搬迁拆除启动招标，12/22起取文件</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西工大征地启动！东马坊村局部搬迁拆除招标~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+名校+征地，区域发展向，需客观引用招标公告</div>
+</div>
 <a class="link" href="https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261221_27916618.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p11763"><div class="page-hd"><h2>中国民航网 <small>1条</small></h2><p>平台：中国民航网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p82516"><div class="page-hd"><h2>中国民航网 <small>1条</small></h2><p>平台：中国民航网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>66</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="http://www.caacnews.com.cn/1/5/202612/t20261221_1399122.html" target="_blank" rel="noopener">西安咸阳机场航空器除冰效能再升级</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">中国民航网</span><span class="date">2026-12-21</span></div>
 <p class="sum">今冬首场降雪以来累计完成航班除冰1250架次，推行定点慢车除冰新模式</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>今冬首场雪！西安机场除冰1250架次，出行注意~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+机场+数字锚点，出行实用，时效性强</div>
+</div>
 <a class="link" href="http://www.caacnews.com.cn/1/5/202612/t20261221_1399122.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p34686"><div class="page-hd"><h2>凤凰网陕西 <small>1条</small></h2><p>平台：凤凰网陕西 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p50138"><div class="page-hd"><h2>凤凰网陕西 <small>1条</small></h2><p>平台：凤凰网陕西 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>65</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://sn.ifeng.com/c/8z2Rs7xCztQ" target="_blank" rel="noopener">西安发布重污染天气橙色预警 中小学减少户外活动</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">凤凰网陕西</span><span class="date">2026-12-21</span></div>
 <p class="sum">预警要求中小学幼儿园减少或停止户外活动，及时开启空气净化装置</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>重污染橙色预警！西安中小学减少户外活动~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+民生+家长关注，需客观转述预警要求</div>
+</div>
 <a class="link" href="https://sn.ifeng.com/c/8z2Rs7xCztQ" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p30567"><div class="page-hd"><h2>西安高新区官网 <small>1条</small></h2><p>平台：西安高新区官网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p96713"><div class="page-hd"><h2>西安高新区官网 <small>1条</small></h2><p>平台：西安高新区官网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>62</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://xdz.xa.gov.cn/web_files/xdz/file/2026/12/11/202612110950590617217.pdf" target="_blank" rel="noopener">征地补偿安置公告 西(高新)征补告字〔2026〕第17号</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">西安高新区官网</span><span class="date">2026-12-11</span></div>
 <p class="sum">兴隆、细柳街办征地，补偿登记截至2027/1/2，长安区6.5万/人社保标准</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>高新征地补偿公示！兴隆细柳社保标准6.5万/人~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+征地+补偿数字，涉及人群强关注，需客观引用公告</div>
+</div>
 <a class="link" href="https://xdz.xa.gov.cn/web_files/xdz/file/2026/12/11/202612110950590617217.pdf" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p4247"><div class="page-hd"><h2>陕西日报 <small>1条</small></h2><p>平台：陕西日报 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p80092"><div class="page-hd"><h2>陕西日报 <small>1条</small></h2><p>平台：陕西日报 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🚇 地铁交通 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>62</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://esb.sxdaily.com.cn/pc/content/202612/18/content_2594052.html" target="_blank" rel="noopener">西安咸阳国际机场中转服务再升级</a></h3>
 <div class="meta"><span class="tag">🚇 地铁交通</span><span class="plat">陕西日报</span><span class="date">2026-12-18</span></div>
 <p class="sum">截至11月底年运送旅客4342.2万人次、中转589.6万人次占比近14%</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安机场中转旅客589万！服务再升级，出行更方便~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>地铁交通+机场+数字锚点，出行向，实用信息</div>
+</div>
 <a class="link" href="https://esb.sxdaily.com.cn/pc/content/202612/18/content_2594052.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p74805"><div class="page-hd"><h2>陕西教育传媒网 <small>1条</small></h2><p>平台：陕西教育传媒网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p48435"><div class="page-hd"><h2>陕西教育传媒网 <small>1条</small></h2><p>平台：陕西教育传媒网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🎓 学区教育 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>61</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://snedunews.com/xsc/21983.html" target="_blank" rel="noopener">西安多所学校发布2027年招生入学预警</a></h3>
 <div class="meta"><span class="tag">🎓 学区教育</span><span class="plat">陕西教育传媒网</span><span class="date">2026-12-04</span></div>
 <p class="sum">经开二中、经开五中、经开三中等发布预警，后期购房落户子女或统筹分流</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安多校2027预警！房户一致也可能被统筹分流~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>学区教育+学位预警+落户红线，家长强关注，敏感需准确引用</div>
+</div>
 <a class="link" href="https://snedunews.com/xsc/21983.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p14270"><div class="page-hd"><h2>红黑人口库 <small>1条</small></h2><p>平台：红黑人口库 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🔥 借势热点 <small>1条</small></h3><article class="card lv-c">
+<div class="page" id="p95874"><div class="page-hd"><h2>红黑人口库 <small>1条</small></h2><p>平台：红黑人口库 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🔥 借势热点 <small>1条</small></h3><article class="card lv-c">
 <div class="card-top"><span class="score">★★★☆☆ <b>60</b></span><span class="lv lv-c">可关注</span></div>
 <h3><a href="https://www.hongheiku.com/shijirenkou/1329.html" target="_blank" rel="noopener">西安市人口数据（2025年末常住1323.63万）</a></h3>
 <div class="meta"><span class="tag">🔥 借势热点</span><span class="plat">红黑人口库</span><span class="date">2026-12-08</span></div>
 <p class="sum">2026年初常住1323.63万，较上年增6.87万，北方城市增量第三</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安常住人口1323.63万！北方城市增量第三~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>借势热点+人口数据+数字锚点，城市发展向，人口是购房基本盘</div>
+</div>
 <a class="link" href="https://www.hongheiku.com/shijirenkou/1329.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p28650"><div class="page-hd"><h2>西安网 <small>1条</small></h2><p>平台：西安网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
+<div class="page" id="p6484"><div class="page-hd"><h2>西安网 <small>1条</small></h2><p>平台：西安网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
 <div class="card-top"><span class="score">★★★☆☆ <b>57</b></span><span class="lv lv-d">一般</span></div>
 <h3><a href="https://zhengqi.xiancity.cn/system/2026/12/18/031281581.shtml" target="_blank" rel="noopener">筑牢民生用气安全防线</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">西安网</span><span class="date">2026-12-18</span></div>
 <p class="sum">西安华润燃气完成小寨门站无人值守升级投运，开通24小时抢修热线保冬供</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>西安华润燃气完成门站升级！24小时抢修保冬供~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+燃气+民生，实用信息，背景向</div>
+</div>
 <a class="link" href="https://zhengqi.xiancity.cn/system/2026/12/18/031281581.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p58546"><div class="page-hd"><h2>西安市纪委网站 <small>1条</small></h2><p>平台：西安市纪委网站 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
+<div class="page" id="p92463"><div class="page-hd"><h2>西安市纪委网站 <small>1条</small></h2><p>平台：西安市纪委网站 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
 <div class="card-top"><span class="score">★★★☆☆ <b>57</b></span><span class="lv lv-d">一般</span></div>
 <h3><a href="https://xian.qinfeng.gov.cn/info/1020/46747.htm" target="_blank" rel="noopener">全市首个再生水厂集中供热示范项目投产</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">西安市纪委网站</span><span class="date">2026-12-18</span></div>
 <p class="sum">再生水厂集中供热保障270万㎡、缓解天然气保供压力</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>再生水厂也能供暖！西安270万㎡用上绿色热源~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>居住成本+供暖+数字锚点，民生新事物，正面叙事</div>
+</div>
 <a class="link" href="https://xian.qinfeng.gov.cn/info/1020/46747.htm" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p51808"><div class="page-hd"><h2>西安市政府 <small>1条</small></h2><p>平台：西安市政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-d">
+<div class="page" id="p27038"><div class="page-hd"><h2>西安市政府 <small>1条</small></h2><p>平台：西安市政府 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏙️ 规划区划 <small>1条</small></h3><article class="card lv-d">
 <div class="card-top"><span class="score">★★★☆☆ <b>52</b></span><span class="lv lv-d">一般</span></div>
 <h3><a href="https://www.xa.gov.cn/gk/zdjsxm/pzfw/2130928149720018945.html" target="_blank" rel="noopener">新城区ZC-XC-09-16-01地块实施详细规划公示</a></h3>
 <div class="meta"><span class="tag">🏙️ 规划区划</span><span class="plat">西安市政府</span><span class="date">2026-12-10</span></div>
 <p class="sum">幸福南路以东规划28.388亩二类城镇住宅用地，容积率1.2-3.66、限高100米</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>新城幸福南路规划28亩住宅地！容积率1.2-3.66~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>规划区划+地块公示+数字锚点，本地规划向，影响有限</div>
+</div>
 <a class="link" href="https://www.xa.gov.cn/gk/zdjsxm/pzfw/2130928149720018945.html" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div>
-<div class="page" id="p32043"><div class="page-hd"><h2>陕西网 <small>1条</small></h2><p>平台：陕西网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
+<div class="page" id="p67888"><div class="page-hd"><h2>陕西网 <small>1条</small></h2><p>平台：陕西网 · 下方按话题类型分组</p></div><section class="topic-sec"><h3>🏢 居住成本 <small>1条</small></h3><article class="card lv-d">
 <div class="card-top"><span class="score">★★★☆☆ <b>52</b></span><span class="lv lv-d">一般</span></div>
 <h3><a href="https://www.ishaanxi.com/c/2026/1213/3864473.shtml" target="_blank" rel="noopener">西安住房公积金提取最新提醒</a></h3>
 <div class="meta"><span class="tag">🏢 居住成本</span><span class="plat">陕西网</span><span class="date">2026-12-13</span></div>
 <p class="sum">无房职工租房签约提取线上开通、按月到账，上限2000元，多子女青年上浮至2400元</p>
+<div class="recbox">
+<div class="rec-title"><span class="rec-label">💡 推荐标题</span>公积金按月到账最高2000元！无房职工租房可提~</div>
+<div class="rec-reason"><span class="rec-label">📌 推荐理由</span>公积金强相关+数字锚点+租房提取，青年刚需，实用性强</div>
+</div>
 <a class="link" href="https://www.ishaanxi.com/c/2026/1213/3864473.shtml" target="_blank" rel="noopener">打开原文 ↗</a>
 </article></section></div></div>
-<footer>推荐指数＝话题相关度 + 官方性 + 时效 + 热度 − AI号/软文降分 ｜ 仅供选题参考，事实以原文/官方为准</footer>
+<footer>推荐指数＝话题相关度 + 官方性 + 时效 + 热度 − AI号/软文降分 ｜ 推荐标题按历史高访问量风格拟定，仅供选题参考，事实以原文/官方为准</footer>
 <script>
 function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));document.querySelector('[data-p="'+id+'"]').classList.add('active');window.scrollTo(0,0)}
 document.querySelectorAll('.nav-btn').forEach(b=>b.onclick=()=>show(b.dataset.p));
