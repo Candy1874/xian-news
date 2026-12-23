@@ -650,13 +650,14 @@ footer{text-align:center;color:#a0aec0;font-size:12px;padding:26px 0 90px}
 var boxes=document.querySelectorAll('.pickbox');
 var bar=document.getElementById('pickbar'), num=document.getElementById('pbNum'), tip=document.getElementById('pbTip');
 function refresh(){
-  var sel=[];
+  var gids={};
   boxes.forEach(function(b){
     var c=b.closest('.card');
-    if(b.checked){c.classList.add('picked');sel.push(b);}else{c.classList.remove('picked');}
+    if(b.checked){c.classList.add('picked');gids[b.value]=1;}else{c.classList.remove('picked');}
   });
-  num.textContent=sel.length;
-  bar.classList.toggle('show',sel.length>0);
+  var n=Object.keys(gids).length;
+  num.textContent=n;
+  bar.classList.toggle('show',n>0);
 }
 boxes.forEach(function(b){b.addEventListener('change',function(){
   boxes.forEach(function(o){if(o.value===b.value)o.checked=b.checked;});
